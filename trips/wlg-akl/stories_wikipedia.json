@@ -35,7 +35,7 @@
  },
  "Q4870427": {
   "name": "Battle Hill",
-  "hook": "{approach}: Battle Hill. In August 1846, Ngāti Toa under Te Rangihaeata held a forest ridge here for a week against a colonial force, then vanished in the rain.",
+  "hook": "{approach}: Battle Hill. In August 1846, Ngāti Toa under Te Rangihaeata held a forest ridge near here for a week against a colonial force, then vanished in the rain.",
   "story": "In 1846 a colonial force under Major Last was trying to end resistance to European settlement around the Hutt Valley. It was pursuing more than three hundred Ngāti Toa, women and children among them, led by the chief Te Rangihaeata. On the sixth of August the force found Te Rangihaeata behind a breastwork on the crest of a narrow forest ridge, about six kilometres north of Pāuatahanui. On the Government side were European troops and police, about a hundred Ngāti Toa under their chief Rawiri Puaha, and a hundred and fifty Ngāti Awa. The attackers got within fifty yards before a Ngāti Toa fighter hidden in a tree shot dead the acting brigade major, Ensign Blackburn. Major Last would not order a suicidal frontal assault, and the bush made it impossible to go around. So his men fired thousands of musket rounds, to little effect. Two days later they brought up two small mortars and fired about eighty shells at the ridge. On the tenth, the regular troops pulled back. And on the thirteenth, Ngāti Awa found that Te Rangihaeata had slipped away under cover of rain and darkness. The ridge is now Battle Hill Farm Forest Park.",
   "sources": [
    {
@@ -370,7 +370,7 @@
  },
  "Q1723186": {
   "name": "Maungakiekie / One Tree Hill",
-  "hook": "{approach}: Maungakiekie, One Tree Hill, once the largest pā on the Auckland isthmus. For twenty years now, it has been a one tree hill without its one tree.",
+  "hook": "{approach}: Maungakiekie, One Tree Hill, once the largest pā on the Auckland isthmus. Its famous lone tree was attacked with a chainsaw, twice.",
   "story": "Maungakiekie means mountain of the kiekie vine. It is a volcano that erupted about sixty-seven thousand years ago, and in pre-European times it was the largest pā on the Auckland isthmus, with terraces built in the seventeenth century by the Ngāti Awa chief Tītahi. Under Kiwi Tāmaki, paramount chief of the Waiohua confederation, the cone and its surroundings may have been home to as many as five thousand people. A sprig of tōtara was once planted on the summit, giving the hill another name: Te Tōtara-i-āhua, the tōtara that stands alone. When colonial Auckland was founded, a single tree stood near the top, which gave the hill its English name. It was cut down by a settler in 1852. In 1875 John Logan Campbell, who later gave the land around it to the public as Cornwall Park, planted Monterey pines; native trees he planted kept failing. By 1960 one pine was left. Māori activists attacked it with chainsaws in 1994, on the anniversary of the 1835 Declaration of Independence, to draw attention to injustices against Māori, and again in 2000. The tree could not recover and was removed in 2001. Then, at a dawn ceremony in June 2016, nine young tōtara and pōhutukawa were planted on the summit. One day, the strongest will be left to stand alone.",
   "sources": [
    {
@@ -378,9 +378,7 @@
     "url": "https://en.wikipedia.org/wiki/Maungakiekie_/_One_Tree_Hill"
    }
   ],
-  "flags": [
-   "Hook says 'for twenty years now' (tree removed 2001); new trees were planted in 2016, so it's not treeless: the hook is phrased about the original lone tree."
-  ],
+  "flags": [],
   "maori_note": "Tāmaki Māori history from the English Wikipedia article. Not yet checked with Tūpuna Maunga Authority or Ngāti Whātua sources."
  }
 }

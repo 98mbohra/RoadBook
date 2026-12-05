@@ -26,7 +26,9 @@
   ],
   "flags": [],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/katherine-mansfield-s-birthplace-Q6376474_hook.mp3",
+  "story_audio": "audio/katherine-mansfield-s-birthplace-Q6376474_story.mp3"
  },
  {
   "id": "porirua-lunatic-asylum-Q7230109",
@@ -57,7 +59,9 @@
    "The Heritage NZ entry 7444 is the list number Wikidata gives for this place; check the link opens the right entry."
   ],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/porirua-lunatic-asylum-Q7230109_hook.mp3",
+  "story_audio": "audio/porirua-lunatic-asylum-Q7230109_story.mp3"
  },
  {
   "id": "battle-hill-Q4870427",
@@ -70,7 +74,7 @@
   "side": "left",
   "offset_m": 992,
   "kind": "place",
-  "hook_text": "Coming up on your left: Battle Hill. In August 1846, Ngāti Toa under Te Rangihaeata held a forest ridge here for a week against a colonial force, then vanished in the rain.",
+  "hook_text": "Coming up on your left: Battle Hill. In August 1846, Ngāti Toa under Te Rangihaeata held a forest ridge near here for a week against a colonial force, then vanished in the rain.",
   "story_text": "In 1846 a colonial force under Major Last was trying to end resistance to European settlement around the Hutt Valley. It was pursuing more than three hundred Ngāti Toa, women and children among them, led by the chief Te Rangihaeata. On the sixth of August the force found Te Rangihaeata behind a breastwork on the crest of a narrow forest ridge, about six kilometres north of Pāuatahanui. On the Government side were European troops and police, about a hundred Ngāti Toa under their chief Rawiri Puaha, and a hundred and fifty Ngāti Awa. The attackers got within fifty yards before a Ngāti Toa fighter hidden in a tree shot dead the acting brigade major, Ensign Blackburn. Major Last would not order a suicidal frontal assault, and the bush made it impossible to go around. So his men fired thousands of musket rounds, to little effect. Two days later they brought up two small mortars and fired about eighty shells at the ridge. On the tenth, the regular troops pulled back. And on the thirteenth, Ngāti Awa found that Te Rangihaeata had slipped away under cover of rain and darkness. The ridge is now Battle Hill Farm Forest Park.",
   "sources": [
    {
@@ -81,7 +85,9 @@
   ],
   "flags": [],
   "maori": true,
-  "maori_note": "Ngāti Toa history retold from the English Wikipedia account, which leans on colonial records. Not yet checked against Ngāti Toa Rangatira's own sources."
+  "maori_note": "Ngāti Toa history retold from the English Wikipedia account, which leans on colonial records. Not yet checked against Ngāti Toa Rangatira's own sources.",
+  "hook_audio": "audio/battle-hill-Q4870427_hook.mp3",
+  "story_audio": "audio/battle-hill-Q4870427_story.mp3"
  },
  {
   "id": "the-1936-paraparaumu-train-wreck-22912648",
@@ -105,7 +111,9 @@
   ],
   "flags": [],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/the-1936-paraparaumu-train-wreck-22912648_hook.mp3",
+  "story_audio": "audio/the-1936-paraparaumu-train-wreck-22912648_story.mp3"
  },
  {
   "id": "mirek-sm-ek-s-beehive-kilns-20999204",
@@ -134,7 +142,9 @@
   ],
   "flags": [],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/mirek-sm-ek-s-beehive-kilns-20999204_hook.mp3",
+  "story_audio": "audio/mirek-sm-ek-s-beehive-kilns-20999204_story.mp3"
  },
  {
   "id": "the-tararua-range-Q497196",
@@ -160,7 +170,9 @@
    "A distant landmark (about 18 km away): it may be hidden by cloud or hills."
   ],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/the-tararua-range-Q497196_hook.mp3",
+  "story_audio": "audio/the-tararua-range-Q497196_story.mp3"
  },
  {
   "id": "lake-horowhenua-Q2545177",
@@ -184,7 +196,9 @@
   ],
   "flags": [],
   "maori": true,
-  "maori_note": "Muaūpoko history from the English Wikipedia article. Not yet checked against Muaūpoko or Te Ara sources."
+  "maori_note": "Muaūpoko history from the English Wikipedia article. Not yet checked against Muaūpoko or Te Ara sources.",
+  "hook_audio": "audio/lake-horowhenua-Q2545177_hook.mp3",
+  "story_audio": "audio/lake-horowhenua-Q2545177_story.mp3"
  },
  {
   "id": "oranjehof-foxton-96397645",
@@ -208,7 +222,9 @@
   ],
   "flags": [],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/oranjehof-foxton-96397645_hook.mp3",
+  "story_audio": "audio/oranjehof-foxton-96397645_story.mp3"
  },
  {
   "id": "the-sanson-tramway-Q7419028",
@@ -232,7 +248,9 @@
   ],
   "flags": [],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/the-sanson-tramway-Q7419028_hook.mp3",
+  "story_audio": "audio/the-sanson-tramway-Q7419028_story.mp3"
  },
  {
   "id": "bulls-Q834869",
@@ -256,7 +274,9 @@
   ],
   "flags": [],
   "maori": true,
-  "maori_note": "Māori place names and marae history from the English Wikipedia article. Not yet checked with Ngāti Parewahawaha."
+  "maori_note": "Māori place names and marae history from the English Wikipedia article. Not yet checked with Ngāti Parewahawaha.",
+  "hook_audio": "audio/bulls-Q834869_hook.mp3",
+  "story_audio": "audio/bulls-Q834869_story.mp3"
  },
  {
   "id": "the-ghost-of-silverhope-11007881",
@@ -282,7 +302,9 @@
    "The digitised text ends mid-sentence ('put beneath the sod without…'); the reading 'without a Christian burial' joins two fragments. Check the original page for the rest."
   ],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/the-ghost-of-silverhope-11007881_hook.mp3",
+  "story_audio": "audio/the-ghost-of-silverhope-11007881_story.mp3"
  },
  {
   "id": "makohine-viaduct-29241884",
@@ -306,7 +328,9 @@
   ],
   "flags": [],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/makohine-viaduct-29241884_hook.mp3",
+  "story_audio": "audio/makohine-viaduct-29241884_story.mp3"
  },
  {
   "id": "mangaweka-Q1767257",
@@ -332,7 +356,9 @@
    "What happened to the DC-3 after it was put up for sale in 2023 isn't in the source."
   ],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/mangaweka-Q1767257_hook.mp3",
+  "story_audio": "audio/mangaweka-Q1767257_story.mp3"
  },
  {
   "id": "taihape-s-world-record-shearer-26315675",
@@ -359,7 +385,9 @@
    "Vella's first name isn't given."
   ],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/taihape-s-world-record-shearer-26315675_hook.mp3",
+  "story_audio": "audio/taihape-s-world-record-shearer-26315675_story.mp3"
  },
  {
   "id": "turangarere-27527213",
@@ -385,7 +413,9 @@
    "The people who rescued him aren't named in the article."
   ],
   "maori": true,
-  "maori_note": "A 1904 newspaper account of local Māori rescuing a settler; the rescuers and their pā are not named. Not a traditional story."
+  "maori_note": "A 1904 newspaper account of local Māori rescuing a settler; the rescuers and their pā are not named. Not a traditional story.",
+  "hook_audio": "audio/turangarere-27527213_hook.mp3",
+  "story_audio": "audio/turangarere-27527213_story.mp3"
  },
  {
   "id": "ng-uruhoe-erupts-1909-13991770",
@@ -412,7 +442,9 @@
    "The whirlwind passage is only partly legible in the digitised text."
   ],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/ng-uruhoe-erupts-1909-13991770_hook.mp3",
+  "story_audio": "audio/ng-uruhoe-erupts-1909-13991770_story.mp3"
  },
  {
   "id": "mount-ruapehu-Q207284",
@@ -438,7 +470,9 @@
    "A distant landmark: it may be in cloud."
   ],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/mount-ruapehu-Q207284_hook.mp3",
+  "story_audio": "audio/mount-ruapehu-Q207284_story.mp3"
  },
  {
   "id": "tongariro-and-ng-uruhoe-Q122795",
@@ -464,7 +498,9 @@
    "A distant landmark: it may be in cloud."
   ],
   "maori": true,
-  "maori_note": "The 1887 Ngāti Tūwharetoa story is from the English Wikipedia article. Not yet checked against Ngāti Tūwharetoa or Te Ara sources."
+  "maori_note": "The 1887 Ngāti Tūwharetoa story is from the English Wikipedia article. Not yet checked against Ngāti Tūwharetoa or Te Ara sources.",
+  "hook_audio": "audio/tongariro-and-ng-uruhoe-Q122795_hook.mp3",
+  "story_audio": "audio/tongariro-and-ng-uruhoe-Q122795_story.mp3"
  },
  {
   "id": "pihanga-Q7193481",
@@ -490,7 +526,9 @@
    "The Matapuna section of the Wikipedia article is thinly sourced; please check it."
   ],
   "maori": true,
-  "maori_note": "Māori tradition as summarised in English Wikipedia. Tellings vary between iwi; not yet checked with Ngāti Tūwharetoa or Te Ara sources."
+  "maori_note": "Māori tradition as summarised in English Wikipedia. Tellings vary between iwi; not yet checked with Ngāti Tūwharetoa or Te Ara sources.",
+  "hook_audio": "audio/pihanga-Q7193481_hook.mp3",
+  "story_audio": "audio/pihanga-Q7193481_story.mp3"
  },
  {
   "id": "lake-taup-Q199903",
@@ -514,7 +552,9 @@
   ],
   "flags": [],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/lake-taup-Q199903_hook.mp3",
+  "story_audio": "audio/lake-taup-Q199903_story.mp3"
  },
  {
   "id": "the-hatepe-eruption-Q3775494",
@@ -551,7 +591,9 @@
    "The red-sky link is described in the source as a possible correlation."
   ],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/the-hatepe-eruption-Q3775494_hook.mp3",
+  "story_audio": "audio/the-hatepe-eruption-Q3775494_story.mp3"
  },
  {
   "id": "huka-falls-Q38477",
@@ -575,7 +617,9 @@
   ],
   "flags": [],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/huka-falls-Q38477_hook.mp3",
+  "story_audio": "audio/huka-falls-Q38477_story.mp3"
  },
  {
   "id": "taup-shakes-1922-19856839",
@@ -606,7 +650,9 @@
    "The two articles are from different weeks of the same 1922 earthquake swarm; I've joined them in one story."
   ],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/taup-shakes-1922-19856839_hook.mp3",
+  "story_audio": "audio/taup-shakes-1922-19856839_story.mp3"
  },
  {
   "id": "hatupatu-s-rock-79307828",
@@ -661,7 +707,9 @@
   ],
   "flags": [],
   "maori": true,
-  "maori_note": "The origin of the name is from the English Wikipedia article. Not yet checked with Raukawa sources."
+  "maori_note": "The origin of the name is from the English Wikipedia article. Not yet checked with Raukawa sources.",
+  "hook_audio": "audio/tokoroa-Q112685_hook.mp3",
+  "story_audio": "audio/tokoroa-Q112685_story.mp3"
  },
  {
   "id": "the-put-ruru-bush-tram-14817115",
@@ -685,7 +733,9 @@
   ],
   "flags": [],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/the-put-ruru-bush-tram-14817115_hook.mp3",
+  "story_audio": "audio/the-put-ruru-bush-tram-14817115_story.mp3"
  },
  {
   "id": "t-rau-Q2436180",
@@ -709,7 +759,9 @@
   ],
   "flags": [],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/t-rau-Q2436180_hook.mp3",
+  "story_audio": "audio/t-rau-Q2436180_story.mp3"
  },
  {
   "id": "horahora-the-drowned-power-station-Q5902511",
@@ -733,7 +785,9 @@
   ],
   "flags": [],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/horahora-the-drowned-power-station-Q5902511_hook.mp3",
+  "story_audio": "audio/horahora-the-drowned-power-station-Q5902511_story.mp3"
  },
  {
   "id": "cambridge-Q1028261",
@@ -759,7 +813,9 @@
    "SH1 now bypasses the town centre on the Waikato Expressway; the story still plays as you pass."
   ],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/cambridge-Q1028261_hook.mp3",
+  "story_audio": "audio/cambridge-Q1028261_story.mp3"
  },
  {
   "id": "the-saurian-monster-28104178",
@@ -786,7 +842,9 @@
    "'Auckland showman' is my reading of a damaged line."
   ],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/the-saurian-monster-28104178_hook.mp3",
+  "story_audio": "audio/the-saurian-monster-28104178_story.mp3"
  },
  {
   "id": "the-hamilton-east-elopement-p4024589",
@@ -818,7 +876,9 @@
    "The order of the letters and the elopement night is my reading of the dates (letters 10 and 11 August)."
   ],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/the-hamilton-east-elopement-p4024589_hook.mp3",
+  "story_audio": "audio/the-hamilton-east-elopement-p4024589_story.mp3"
  },
  {
   "id": "the-huntly-rail-bridge-bombing-29025530",
@@ -842,7 +902,9 @@
   ],
   "flags": [],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/the-huntly-rail-bridge-bombing-29025530_hook.mp3",
+  "story_audio": "audio/the-huntly-rail-bridge-bombing-29025530_story.mp3"
  },
  {
   "id": "rangiriri-26109966",
@@ -866,7 +928,9 @@
   ],
   "flags": [],
   "maori": true,
-  "maori_note": "Kīngitanga history retold from English Wikipedia, which draws on Belich, Cowan and others. Not yet checked against Waikato-Tainui sources."
+  "maori_note": "Kīngitanga history retold from English Wikipedia, which draws on Belich, Cowan and others. Not yet checked against Waikato-Tainui sources.",
+  "hook_audio": "audio/rangiriri-26109966_hook.mp3",
+  "story_audio": "audio/rangiriri-26109966_story.mp3"
  },
  {
   "id": "meremere-26109789",
@@ -895,7 +959,9 @@
   ],
   "flags": [],
   "maori": true,
-  "maori_note": "Kīngitanga history retold from English Wikipedia. Not yet checked against Waikato-Tainui sources."
+  "maori_note": "Kīngitanga history retold from English Wikipedia. Not yet checked against Waikato-Tainui sources.",
+  "hook_audio": "audio/meremere-26109789_hook.mp3",
+  "story_audio": "audio/meremere-26109789_story.mp3"
  },
  {
   "id": "p-keno-1879-was-he-dead-17317191",
@@ -932,7 +998,9 @@
    "The burial is reported in the Poverty Bay Herald summary; the exact day isn't clear."
   ],
   "maori": false,
-  "maori_note": ""
+  "maori_note": "",
+  "hook_audio": "audio/p-keno-1879-was-he-dead-17317191_hook.mp3",
+  "story_audio": "audio/p-keno-1879-was-he-dead-17317191_story.mp3"
  },
  {
   "id": "maungakiekie-one-tree-hill-Q1723186",
@@ -945,7 +1013,7 @@
   "side": "left",
   "offset_m": 1686,
   "kind": "place",
-  "hook_text": "Coming up on your left: Maungakiekie, One Tree Hill, once the largest pā on the Auckland isthmus. For twenty years now, it has been a one tree hill without its one tree.",
+  "hook_text": "Coming up on your left: Maungakiekie, One Tree Hill, once the largest pā on the Auckland isthmus. Its famous lone tree was attacked with a chainsaw, twice.",
   "story_text": "Maungakiekie means mountain of the kiekie vine. It is a volcano that erupted about sixty-seven thousand years ago, and in pre-European times it was the largest pā on the Auckland isthmus, with terraces built in the seventeenth century by the Ngāti Awa chief Tītahi. Under Kiwi Tāmaki, paramount chief of the Waiohua confederation, the cone and its surroundings may have been home to as many as five thousand people. A sprig of tōtara was once planted on the summit, giving the hill another name: Te Tōtara-i-āhua, the tōtara that stands alone. When colonial Auckland was founded, a single tree stood near the top, which gave the hill its English name. It was cut down by a settler in 1852. In 1875 John Logan Campbell, who later gave the land around it to the public as Cornwall Park, planted Monterey pines; native trees he planted kept failing. By 1960 one pine was left. Māori activists attacked it with chainsaws in 1994, on the anniversary of the 1835 Declaration of Independence, to draw attention to injustices against Māori, and again in 2000. The tree could not recover and was removed in 2001. Then, at a dawn ceremony in June 2016, nine young tōtara and pōhutukawa were planted on the summit. One day, the strongest will be left to stand alone.",
   "sources": [
    {
@@ -954,10 +1022,10 @@
     "licence": "Wikipedia, CC BY-SA 4.0"
    }
   ],
-  "flags": [
-   "Hook says 'for twenty years now' (tree removed 2001); new trees were planted in 2016, so it's not treeless: the hook is phrased about the original lone tree."
-  ],
+  "flags": [],
   "maori": true,
-  "maori_note": "Tāmaki Māori history from the English Wikipedia article. Not yet checked with Tūpuna Maunga Authority or Ngāti Whātua sources."
+  "maori_note": "Tāmaki Māori history from the English Wikipedia article. Not yet checked with Tūpuna Maunga Authority or Ngāti Whātua sources.",
+  "hook_audio": "audio/maungakiekie-one-tree-hill-Q1723186_hook.mp3",
+  "story_audio": "audio/maungakiekie-one-tree-hill-Q1723186_story.mp3"
  }
 ]
