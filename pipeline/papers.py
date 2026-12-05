@@ -102,6 +102,13 @@ def main(trip_dir, only=None):
                 j = judge(rec, t["name"], context)
                 if j and j["dnz_id"] not in seen:
                     seen.add(j["dnz_id"]); hits.append(j)
+        if len(hits) < 5 and near:
+            # ambiguous or rare name: ask for articles that also name a neighbouring place
+            q2 = '"%s" AND (%s)' % (fold(t["name"]), " OR ".join('"%s"' % c for c in near[:8]))
+            for rec in search(q2, 1):
+                j = judge(rec, t["name"], context)
+                if j and j["dnz_id"] not in seen:
+                    seen.add(j["dnz_id"]); hits.append(j)
         hits.sort(key=lambda h: -h["score"])
         out.append(dict(t, context=context, stories=hits[:10]))
         print(f"{t['along_m']//1000:4d} km  {t['name']:<22} {len(hits):3d} kept   "

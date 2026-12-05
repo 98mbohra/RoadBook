@@ -40,7 +40,8 @@ function project(lat, lon) {
 function onPosition(lat, lon, gpsSpeed, accuracy) {
   const now = performance.now();
   const p = project(lat, lon);
-  offRoute = p.d > 2000;
+  // generous: the stored route may go through a town centre that the highway bypasses (e.g. Hamilton)
+  offRoute = p.d > 8000;
   if (gpsSpeed != null && gpsSpeed >= 0) speed = gpsSpeed;
   else if (prev && now > prev.t) speed = Math.max(0, (p.along - prev.along) / ((now - prev.t) / 1000));
   prev = { t: now, along: p.along };
@@ -48,6 +49,7 @@ function onPosition(lat, lon, gpsSpeed, accuracy) {
   setPill('status-gps', mode === 'sim' ? 'Simulated' : `GPS ±${Math.round(accuracy || 0)} m`,
           offRoute ? 'warn' : 'ok');
   if (!offRoute) checkTriggers();
+  else lastAlong = along;          // don't replay everything passed while off the route
   render();
 }
 

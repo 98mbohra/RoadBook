@@ -1,0 +1,9 @@
+{
+ "_help": "Override how a word is spoken: \"Word\": \"IPA\" (Kokoro phonemes). Listed words are treated as te reo Maori. Edit, then re-run tts.py; only changed stories are re-rendered.",
+ "_example": "ˈtaʊpoː",
+ "Smíšek": "smˈiːʃɛk",
+ "Miroslav": "mˈiroslaf",
+ "Oranjehof": "ˈoːrɑɲəhɔf",
+ "Nieuwe": "nˈiwə",
+ "Stroom": "strˈoːm"
+}

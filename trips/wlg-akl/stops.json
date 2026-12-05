@@ -1,0 +1,963 @@
+[
+ {
+  "id": "katherine-mansfield-s-birthplace-Q6376474",
+  "key": "Q6376474",
+  "name": "Katherine Mansfield's birthplace",
+  "lat": -41.270164,
+  "lon": 174.77992,
+  "along_m": 3130,
+  "along_s": 250,
+  "side": "left",
+  "offset_m": 29,
+  "kind": "place",
+  "hook_text": "Coming up: the Thorndon house where Katherine Mansfield was born. One of New Zealand's most famous writers, she later called it a horrid little piggy house.",
+  "story_text": "The house on Tinakori Road was built in 1888, in the middle of an economic depression, for Katherine Mansfield's father, Harold Beauchamp. The family moved in that year, and she was born on the fourteenth of October, a few months later. It was a crowded house: her parents, two sisters, two aunts, her grandmother and a servant, all in a two-storey house about nine metres wide. Wellington was not a healthy city then. Sewage ran in open drains down to the harbour, and in 1891 her baby sister Gwendoline died of cholera at eleven weeks old. In 1893 the family moved to a bigger house in what was then rural Karori. Mansfield never let the place go. She called it 'a dark little cubby hole' and 'a horrid little piggy house', and yet she drew on it again and again, in stories like 'Prelude', 'A Birthday' and 'The Doll's House'. Today it is a Category 1 historic place.",
+  "sources": [
+   {
+    "title": "Katherine Mansfield House and Garden (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Katherine_Mansfield_House_and_Garden",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   },
+   {
+    "title": "Katherine Mansfield Birthplace, Heritage New Zealand List no. 4428",
+    "url": "https://www.heritage.org.nz/list-details/4428/4428",
+    "licence": "Heritage New Zealand List entry"
+   }
+  ],
+  "flags": [],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "porirua-lunatic-asylum-Q7230109",
+  "key": "Q7230109",
+  "name": "Porirua Lunatic Asylum",
+  "lat": -41.140387,
+  "lon": 174.831619,
+  "along_m": 19092,
+  "along_s": 991,
+  "side": "left",
+  "offset_m": 1650,
+  "kind": "place",
+  "hook_text": "Coming up on your left: the site of the old Porirua Lunatic Asylum. Opened in 1887, it was at one time the largest hospital in New Zealand.",
+  "story_text": "In 1884 the government bought land here for a hospital farm. The idea was to relieve overcrowding at Wellington's Mount View asylum by giving patients 'work therapy'. The first building, H Ward, was a single-storey block of twenty-four rooms, and the Porirua Lunatic Asylum opened in 1887. Its first medical superintendent lasted less than a year. After that, the place just kept growing. By 1905 there were seven hundred beds, and in the early 1900s some two thousand staff and patients, enough to shape the development of the whole Wellington region. By the 1940s fifteen hundred people lived here. Patients ranged from people with psychotic illnesses to elderly people with dementia and alcoholics. After the 1942 Wairarapa earthquakes, eight hundred patients had to be moved to other hospitals, and the main building was later pulled down and replaced with villas. In the late 1980s most patients were moved into care in the community, and for the hospital's hundredth birthday, in 1987, a museum opened in F Ward.",
+  "sources": [
+   {
+    "title": "Porirua Lunatic Asylum (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Porirua_Lunatic_Asylum",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   },
+   {
+    "title": "Porirua Lunatic Asylum, Heritage New Zealand List no. 7444",
+    "url": "https://www.heritage.org.nz/list-details/7444/7444",
+    "licence": "Heritage New Zealand List entry"
+   }
+  ],
+  "flags": [
+   "The Heritage NZ entry 7444 is the list number Wikidata gives for this place; check the link opens the right entry."
+  ],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "battle-hill-Q4870427",
+  "key": "Q4870427",
+  "name": "Battle Hill",
+  "lat": -41.051978,
+  "lon": 174.93747,
+  "along_m": 35132,
+  "along_s": 1647,
+  "side": "left",
+  "offset_m": 992,
+  "kind": "place",
+  "hook_text": "Coming up on your left: Battle Hill. In August 1846, Ngāti Toa under Te Rangihaeata held a forest ridge here for a week against a colonial force, then vanished in the rain.",
+  "story_text": "In 1846 a colonial force under Major Last was trying to end resistance to European settlement around the Hutt Valley. It was pursuing more than three hundred Ngāti Toa, women and children among them, led by the chief Te Rangihaeata. On the sixth of August the force found Te Rangihaeata behind a breastwork on the crest of a narrow forest ridge, about six kilometres north of Pāuatahanui. On the Government side were European troops and police, about a hundred Ngāti Toa under their chief Rawiri Puaha, and a hundred and fifty Ngāti Awa. The attackers got within fifty yards before a Ngāti Toa fighter hidden in a tree shot dead the acting brigade major, Ensign Blackburn. Major Last would not order a suicidal frontal assault, and the bush made it impossible to go around. So his men fired thousands of musket rounds, to little effect. Two days later they brought up two small mortars and fired about eighty shells at the ridge. On the tenth, the regular troops pulled back. And on the thirteenth, Ngāti Awa found that Te Rangihaeata had slipped away under cover of rain and darkness. The ridge is now Battle Hill Farm Forest Park.",
+  "sources": [
+   {
+    "title": "Battle of Battle Hill (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Battle_Hill",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [],
+  "maori": true,
+  "maori_note": "Ngāti Toa history retold from the English Wikipedia account, which leans on colonial records. Not yet checked against Ngāti Toa Rangatira's own sources."
+ },
+ {
+  "id": "the-1936-paraparaumu-train-wreck-22912648",
+  "key": "Q122912648",
+  "name": "The 1936 Paraparaumu train wreck",
+  "lat": -40.920277777,
+  "lon": 175.004166666,
+  "along_m": 51100,
+  "along_s": 2315,
+  "side": "right",
+  "offset_m": 1089,
+  "kind": "place",
+  "hook_text": "Coming up on your right: Paraparaumu, where one wet Sunday morning in 1936 the Night Limited express ran into a landslide. A dairy farmer had seen the slip and tried to stop it.",
+  "story_text": "It was the thirtieth of August, 1936, in heavy rain. The Night Limited express, on its way from Auckland to Wellington with seventy passengers aboard, was doing about eighty kilometres an hour when, at twenty-five past six in the morning, it struck a slip four hundred metres south of Paraparaumu station. The train toppled down a three-metre embankment onto its side and stopped a few metres from the road. Five carriages left the rails, the roof of the first passenger carriage was torn off, and the engine ended up half buried in mud. A local dairy farmer, William Howell, had spotted the slip while bringing in his cows for milking. He ran for the station, meaning to break the signal wire so the signal would show danger. He was too late. As the train came on he tried to wave it down, but in the heavy rain nobody saw him. He raised the alarm, and a relief train and ambulances came up from Wellington. Five people were hurt. One of them, a passenger named Arthur Frederick Bush, who had broken both legs, died in Wellington Hospital a week later. Even the clean-up was a struggle: the slip kept sliding faster than the men could shovel.",
+  "sources": [
+   {
+    "title": "1936 Paraparaumu train wreck (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1936_Paraparaumu_train_wreck",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "mirek-sm-ek-s-beehive-kilns-20999204",
+  "key": "Q120999204",
+  "name": "Mirek Smíšek's beehive kilns",
+  "lat": -40.796045,
+  "lon": 175.12779,
+  "along_m": 69825,
+  "along_s": 3081,
+  "side": "right",
+  "offset_m": 64,
+  "kind": "place",
+  "hook_text": "Coming up: the beehive kilns of the potter Mirek Smíšek at Te Horo. He made about seven hundred pots for The Lord of the Rings, often in three sizes.",
+  "story_text": "Miroslav Smíšek was born in Czechoslovakia in 1925. He spent most of the Second World War in labour camps because of his work in the anti-Nazi resistance, and after the Czech coup he fled Europe altogether. First he went to Australia, where he worked in the brick industry while taking pottery classes, then in 1951 to Auckland. He worked for Crown Lynn, then at a brick and pipe company in Nelson, where he learned salt glazing, and by the late 1950s he had become New Zealand's first full-time studio potter. He studied in Kyoto, and under Bernard Leach at St Ives, and in 1968 he moved to the Kāpiti Coast and bought a property here at Te Horo for his pottery. Decades later came an unusual commission: about seven hundred earthenware pieces for The Lord of the Rings films. He often had to make each piece two or three times, in different sizes, so the same jug or bowl could be used by hobbits, humans and giants. His two beehive kilns are now a Category 2 historic place.",
+  "sources": [
+   {
+    "title": "Mirek Smíšek (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mirek_Smíšek",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   },
+   {
+    "title": "Mirek Smíšek Beehive Kilns, Heritage New Zealand List no. 9722",
+    "url": "https://www.heritage.org.nz/list-details/9722/9722",
+    "licence": "Heritage New Zealand List entry"
+   }
+  ],
+  "flags": [],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "the-tararua-range-Q497196",
+  "key": "Q497196",
+  "name": "The Tararua Range",
+  "lat": -40.8,
+  "lon": 175.4,
+  "along_m": 81102,
+  "along_s": 3623,
+  "side": "right",
+  "offset_m": 18249,
+  "kind": "place",
+  "hook_text": "Look out to your right: the Tararua Range, eighty kilometres of mostly wild mountains. One of its peaks has a Māori name meaning hill of desolation.",
+  "story_text": "The Tararua Range runs for eighty kilometres, from near Palmerston North down to the top of the Hutt Valley. Most of it is wilderness, protected as the Tararua Forest Park. Its highest peak is Mitre, Pukeamoamo, at fifteen hundred and seventy metres, and fifteen of its peaks top fifteen hundred metres. Mount Hector is named after the scientist Sir James Hector; its Māori name, Pukemoumou, means hill of desolation. If you see the skyline, notice how even it is. The summits mostly sit between thirteen and fifteen hundred metres, and geologists read that as a clue that this was once a fairly level, low-lying plain. About ten million years ago it was thrust upward to make a mountainous backbone for the southern North Island, and erosion then carved it into parallel ranges split by deep river valleys. Ten rivers rise on its slopes, supplying water to towns all the way from Palmerston North to Wellington.",
+  "sources": [
+   {
+    "title": "Tararua Range (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tararua_Range",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [
+   "A distant landmark (about 18 km away): it may be hidden by cloud or hills."
+  ],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "lake-horowhenua-Q2545177",
+  "key": "Q2545177",
+  "name": "Lake Horowhenua",
+  "lat": -40.61,
+  "lon": 175.2547,
+  "along_m": 93480,
+  "along_s": 4373,
+  "side": "left",
+  "offset_m": 3020,
+  "kind": "place",
+  "hook_text": "Coming up on your left, just west of Levin: Lake Horowhenua, also called Punahau. It belongs to the Muaūpoko iwi, who are working to bring it back to health.",
+  "story_text": "Lake Horowhenua, also known as Punahau, lies on a sandy plain between Levin and the Tasman Sea. It is shallow, only about two metres deep, and it was once the heart of a rich wetland ringed by podocarp forest. The trees are long gone, and much of the wetland has been drained. The lake is owned by the Muaūpoko iwi. In the 1820s, Muaūpoko were attacked here by Te Rauparaha and Ngāti Toa, and two pā on islands in the lake were destroyed. The twentieth century brought a different kind of harm: from 1952 to 1987, treated sewage from Levin was discharged into the lake, one of the main reasons it is now so overloaded with nutrients. Muaūpoko, with the Horowhenua Lake Trust, are working to restore the lake and its wetlands, including the smaller Lake Papaitonga nearby, as a conservation area.",
+  "sources": [
+   {
+    "title": "Lake Horowhenua (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lake_Horowhenua",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [],
+  "maori": true,
+  "maori_note": "Muaūpoko history from the English Wikipedia article. Not yet checked against Muaūpoko or Te Ara sources."
+ },
+ {
+  "id": "oranjehof-foxton-96397645",
+  "key": "Q96397645",
+  "name": "Oranjehof, Foxton",
+  "lat": -40.473729,
+  "lon": 175.280452,
+  "along_m": 113021,
+  "along_s": 5408,
+  "side": "left",
+  "offset_m": 402,
+  "kind": "place",
+  "hook_text": "Coming up on your left: Foxton's Dutch museum, Oranjehof, near a flour-grinding Dutch windmill. It tells how the Dutch became New Zealand's 'invisible immigrants'.",
+  "story_text": "Foxton is an unexpected place to find a slice of the Netherlands. Oranjehof, the Dutch Connection Centre, is one of two museums in Te Awahou Nieuwe Stroom, a community hub created by the Dutch Connection Museum Trust together with the Horowhenua District Council and the Te Taitoa Māori o Te Awahou Trust. Nearby stands De Molen, a flour-grinding windmill. The museum points out that Dutch influence reaches even the country's name, thanks to Abel Tasman's arrival in 1642, a hundred and twenty-seven years before Captain Cook. But its real subject is more recent. From the 1950s and 60s, Dutch immigrants and their children helped make New Zealand a more diverse country, yet it became the norm to set the old culture aside and speak English at home. They blended in so well that they became known as the 'invisible immigrants'. Oranjehof gathers what they brought, from art and language to family treasures, including work by the photographer Ans Westra. By the museum's count, about one New Zealander in forty has some Dutch heritage or connection.",
+  "sources": [
+   {
+    "title": "Oranjehof (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Oranjehof",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "the-sanson-tramway-Q7419028",
+  "key": "Q7419028",
+  "name": "The Sanson Tramway",
+  "lat": -40.391,
+  "lon": 175.3166,
+  "along_m": 122753,
+  "along_s": 5906,
+  "side": "right",
+  "offset_m": 115,
+  "kind": "place",
+  "hook_text": "Coming up: Sanson, once the end of a council-owned tramway. Its first engine was a steam tram from Wellington that simply wasn't up to the job.",
+  "story_text": "Settlers north of Foxton wanted a rail link to the port, and in 1878 a company was formed to build a line north from Himatangi to Sanson, with hopes it would one day be part of a trunk route from Wellington to the north. Instead, a change in the law made it more attractive for the Manawatu County Council to build it as a tramway, which qualified for subsidies. It reached Sanson on the sixteenth of November 1885, and in 1902 it was extended to the bank of the Rangitīkei River, opposite Bulls. It was never part of the national network. The first engine was the steam tram Hibernia, from Wellington, and it was not up to the job. So the tramway bought cast-off locomotives from New Zealand Railways: light old engines that had been pushed aside by bigger ones, and were quite at home on a country tramway. The Second World War gave the line a last boost, serving contractors building the Ohakea air force base, with petrol restrictions bringing extra traffic. But with peace the traffic dried up, and in 1945 the tramway closed.",
+  "sources": [
+   {
+    "title": "Sanson Tramway (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sanson_Tramway",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "bulls-Q834869",
+  "key": "Q834869",
+  "name": "Bulls",
+  "lat": -40.175,
+  "lon": 175.383333333,
+  "along_m": 150542,
+  "along_s": 7242,
+  "side": "left",
+  "offset_m": 136,
+  "kind": "place",
+  "hook_text": "Coming up: Bulls, where the police station sign reads 'Const-a-bull'. The town is named after James Bull, who owned the first general store.",
+  "story_text": "Bulls takes its name from James Bull, who ran the first general store here. It was first called Bull Town, then renamed Clifton, then, at the urging of Sir William Fox, renamed back to Bulls. The town has made the most of it ever since, with slogans like 'New Zealand gets its milk from Bulls', and a police station sign that reads 'Const-a-bull'. Its Māori name is Pūru, and two older Māori names are recorded for the area: Te Ara Taumaihi, and Ō-hine-puhiawe, the land where Parewahawaha Marae stands. That marae belongs to Ngāti Parewahawaha, a hapū of Ngāti Raukawa, and its meeting house was opened in 1967 by the Māori Queen, Te Atairangikaahu. In 1973 the eastern end of the State Highway 1 bridge over the Rangitīkei River, south-east of town, suddenly collapsed while a bus was crossing it. Remarkably, nobody was killed. And Bulls has an unexpected film credit: farmhouse interiors for the horror film X were shot inside the town hall.",
+  "sources": [
+   {
+    "title": "Bulls, New Zealand (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bulls,_New_Zealand",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [],
+  "maori": true,
+  "maori_note": "Māori place names and marae history from the English Wikipedia article. Not yet checked with Ngāti Parewahawaha."
+ },
+ {
+  "id": "the-ghost-of-silverhope-11007881",
+  "key": "pp:11007881",
+  "name": "The ghost of Silverhope",
+  "lat": -39.968,
+  "lon": 175.53,
+  "along_m": 181100,
+  "along_s": 8800,
+  "side": "right",
+  "offset_m": 0,
+  "kind": "paperspast",
+  "hook_text": "Coming up: Silverhope. In 1894 a newspaper reported a ghost here, a figure with no head, that nobody could get close to.",
+  "story_text": "In April 1894 the Wanganui Chronicle printed a story which, it said, would delight investigators of psychical phenomena. It came from the neighbourhood of Silverhope. The paper's authority was unimpeachable, it insisted, and no satisfactory explanation had yet been found. The central figure was a body without a head, yet seemingly not without some power of mind, and no one had been able to get close enough to learn anything tangible about it. Lights were often seen at night that could hardly be explained away as will-o'-the-wisp. Footsteps were heard with no one there. Gates swung on their hinges, latches clicked, and dogs strained at their chains and barked furiously, with no ordinary mortal about to cause any of it. And to add to it all, the ground had once been occupied by a settler who had been killed by a falling tree, and who, the paper said, was put beneath the sod without a Christian burial. The digitised text of the article stops there, so whatever the Chronicle said next, we'll leave to the dark.",
+  "sources": [
+   {
+    "title": "The Ghost of Silverhope. Wanganui Chronicle, 27 April 1894",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/WC18940427.2.19",
+    "licence": "Papers Past, National Library of NZ: no known copyright restrictions"
+   }
+  ],
+  "flags": [
+   "The digitised text ends mid-sentence ('put beneath the sod without…'); the reading 'without a Christian burial' joins two fragments. Check the original page for the rest."
+  ],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "makohine-viaduct-29241884",
+  "key": "pp:29241884",
+  "name": "Makohine Viaduct",
+  "lat": -39.869999,
+  "lon": 175.68277,
+  "along_m": 200236,
+  "along_s": 9706,
+  "side": "left",
+  "offset_m": 152,
+  "kind": "paperspast",
+  "hook_text": "Coming up: the railway viaduct over the Makohine Stream. While it was being built in 1902, five and a half tons of iron fell nearly three hundred feet.",
+  "story_text": "In January 1902 a telegram from Mangaweka reported an accident at the Makohine viaduct, then under construction, which might easily have cost lives. One of the iron struts, weighing five and a half tons, was being hoisted into position when the shackle broke. The mass of iron fell, smashing through the scaffolding, and buried itself in the ground nearly three hundred feet below. Several workmen had only just passed underneath. One of them heard the men shouting and leapt across onto the neighbouring scaffolding, just as the huge casting came crashing through the platform where he had been working a moment before.",
+  "sources": [
+   {
+    "title": "Extraordinary Accident at Mangaweka. Wairarapa Daily Times, 28 January 1902",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/WDT19020128.2.13",
+    "licence": "Papers Past, National Library of NZ: no known copyright restrictions"
+   }
+  ],
+  "flags": [],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "mangaweka-Q1767257",
+  "key": "Q1767257",
+  "name": "Mangaweka",
+  "lat": -39.809,
+  "lon": 175.789,
+  "along_m": 213095,
+  "along_s": 10295,
+  "side": "left",
+  "offset_m": 21,
+  "kind": "place",
+  "hook_text": "Coming up: Mangaweka. For more than thirty years, a DC-3 airliner stood high above the middle of town, working as a tearoom.",
+  "story_text": "Mangaweka was surveyed in the late 1800s to support the Main Trunk railway and the roads being pushed through this country, and by about 1900 nearly a thousand people lived here. Today it is closer to a hundred. When State Highway 1 was moved in the early 1980s, the old main street was left behind as a historic precinct, and an artists' community has grown up around it. But for decades, what everyone remembered was the plane. A Douglas DC-3, built in 1945 for the US Air Force and passed to the Royal New Zealand Air Force, flew passengers for National Airways under the name Poaka from 1947 until 1969. Then it went top-dressing, until it was retired in 1981 after nearly forty-three thousand flying hours. In 1984 the owners of the local service station set it up in the middle of town as a tearoom, to promote their river adventure company. In 2021 it was taken to Shannon for restoration, and in 2023 it was put up for sale. Nearby, the Rangitīkei River canyon has hosted a flying fox, a bungy jump, and a Lord of the Rings film location.",
+  "sources": [
+   {
+    "title": "Mangaweka (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mangaweka",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [
+   "What happened to the DC-3 after it was put up for sale in 2023 isn't in the source."
+  ],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "taihape-s-world-record-shearer-26315675",
+  "key": "pp:26315675",
+  "name": "Taihape's world-record shearer",
+  "lat": -39.676666666,
+  "lon": 175.796666666,
+  "along_m": 234004,
+  "along_s": 11294,
+  "side": "right",
+  "offset_m": 0,
+  "kind": "paperspast",
+  "hook_text": "Coming up: Taihape. In December 1917 the local paper predicted a world shearing record would fall in a Taihape shed. Days later, it did.",
+  "story_text": "At the end of December 1917 the Wanganui Chronicle reported, with obvious pleasure, that a prediction it had made a few days earlier had come true. The world's best shearing tally, it had said, would be broken by one of the Dominion's champion shearers in a Taihape shed. On the Friday, in Mr J. McCarten's shed, Mr W. Vella finished the day with a world-record tally of three hundred and thirty-nine. The previous best was three hundred and thirty-three, but, the paper pointed out, that had been done on lambs. Vella spent five hours of his day on big ewes, and late in the day, when he'd be feeling the strain. On all lambs, the paper reckoned, he'd have added another five or six. The rest of the board did well too. J. Skinner shore three hundred and four, practically on one leg. J. Queenan got two hundred and sixty-four despite two breakdowns, and L. Amundsen had one breakdown of his own.",
+  "sources": [
+   {
+    "title": "Shearing Extraordinary. Wanganui Chronicle, 31 December 1917",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/WC19171231.2.40",
+    "licence": "Papers Past, National Library of NZ: no known copyright restrictions"
+   }
+  ],
+  "flags": [
+   "The previous record holder's name is unclear in the scan ('Riano'/'Illano'), so it's left out.",
+   "Vella's first name isn't given."
+  ],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "turangarere-27527213",
+  "key": "pp:27527213",
+  "name": "Turangarere",
+  "lat": -39.586,
+  "lon": 175.736,
+  "along_m": 247709,
+  "along_s": 11974,
+  "side": "right",
+  "offset_m": 0,
+  "kind": "paperspast",
+  "hook_text": "Coming up: Turangarere. One Sunday morning in 1904, a man was found here buried in mud up to his neck, and his neighbours dug him out.",
+  "story_text": "A Press Association telegram from Taihape in September 1904 told the story. A carpenter at Turangarere, known as Scotty McIntyre, was found on the Sunday morning buried in the mud up to his neck. Local Māori cut a channel through the mud to reach him, and got him out. He was in a very exhausted condition. They took him to their pā, washed him, and nursed him. It was supposed, the paper said, that McIntyre had been riding home from Taihape after midnight, that his horse fell, and that, wandering along the road in the dark, he got bogged and couldn't get himself out. The telegram ended simply: the man has now recovered.",
+  "sources": [
+   {
+    "title": "A Man Buried in the Mud. Manawatu Standard, 13 September 1904",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/MS19040913.2.22",
+    "licence": "Papers Past, National Library of NZ: no known copyright restrictions"
+   }
+  ],
+  "flags": [
+   "The people who rescued him aren't named in the article."
+  ],
+  "maori": true,
+  "maori_note": "A 1904 newspaper account of local Māori rescuing a settler; the rescuers and their pā are not named. Not a traditional story."
+ },
+ {
+  "id": "ng-uruhoe-erupts-1909-13991770",
+  "key": "pp:13991770",
+  "name": "Ngāuruhoe erupts, 1909",
+  "lat": -39.469,
+  "lon": 175.676,
+  "along_m": 264090,
+  "along_s": 12728,
+  "side": "right",
+  "offset_m": 0,
+  "kind": "paperspast",
+  "hook_text": "Coming up: the volcanoes. In March 1909 people on the Waiouru railway platform watched Ngāuruhoe blast a column of black smoke seven hundred feet into the air.",
+  "story_text": "In March 1909 the Auckland Herald's correspondent telegraphed a vivid description from Waiouru. Passengers on the Wednesday night express had a superb view as the train climbed out onto the Waimarino plains: the sun was well up above Ngāuruhoe, shining on a dense cloud of dust and smoke around the volcano. A dark column rose above the crater and spread out like a mushroom, then the mountain vanished as the train ran behind Hauhungatahi. Soon after the express left Waiouru, the people on the station platform saw what the paper called a magnificent spectacle. From one corner of the cone, which had been letting out lazy puffs every few seconds, there rose a tremendous column of black smoke. It went up in rushes, like a geyser starting to play, to more than seven hundred feet above the crater, lit by the sun. Ash had fallen over the district. Ruapehu's snowfields were almost hidden under grey dust, and the Waiouru plains were pale grey. Then, around noon, a high wind sprang up, and hundreds of whirlwinds of ash began to spin across the plains.",
+  "sources": [
+   {
+    "title": "A Magnificent Spectacle. Poverty Bay Herald, 15 March 1909 (from the Auckland Herald)",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/PBH19090315.2.30.2",
+    "licence": "Papers Past, National Library of NZ: no known copyright restrictions"
+   }
+  ],
+  "flags": [
+   "The scan says 'Hauhangatahi'; I've used the modern spelling Hauhungatahi.",
+   "The whirlwind passage is only partly legible in the digitised text."
+  ],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "mount-ruapehu-Q207284",
+  "key": "Q207284",
+  "name": "Mount Ruapehu",
+  "lat": -39.281666666,
+  "lon": 175.568611111,
+  "along_m": 288226,
+  "along_s": 13814,
+  "side": "left",
+  "offset_m": 14324,
+  "kind": "place",
+  "hook_text": "Look out to your left: Mount Ruapehu, the highest point in the North Island. Its name means pit of noise, and its crater holds a warm, acidic lake.",
+  "story_text": "Ruapehu is the largest active volcano in New Zealand, and at two thousand seven hundred and ninety-seven metres its peak, Tahurangi, is the highest point in the North Island. Between its three summits is a deep, active crater that fills with water between big eruptions. That's Crater Lake, Te Wai ā-moe: warm, acidic, and dangerous. The lake drains into the Whangaehu River, and when eruptions build dams of ash across its outlet, those dams eventually give way. In 1953 one did, sending a lahar, a torrent of volcanic mud and debris, down the river. It caused the Tangiwai disaster, a railway accident in which a hundred and fifty-one people died. Ruapehu also carries the North Island's only glaciers. Eighteen have been recognised, including two inside the active crater itself, New Zealand's only crater glaciers. And on the eastern slopes, the side facing this road, the Mangatoetoenui glacier is one of the main sources of the Waikato River, the river that runs out of Lake Taupō and on through the Waikato.",
+  "sources": [
+   {
+    "title": "Mount Ruapehu (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mount_Ruapehu",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [
+   "A distant landmark: it may be in cloud."
+  ],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "tongariro-and-ng-uruhoe-Q122795",
+  "key": "Q122795",
+  "name": "Tongariro and Ngāuruhoe",
+  "lat": -39.129722222,
+  "lon": 175.635833333,
+  "along_m": 304317,
+  "along_s": 14635,
+  "side": "left",
+  "offset_m": 11562,
+  "kind": "place",
+  "hook_text": "Look out to your left: Mount Tongariro, with its steep cone Ngāuruhoe, which has erupted more than seventy times since 1839.",
+  "story_text": "Tongariro isn't one mountain but at least twelve volcanic cones. The best known, Ngāuruhoe, is often thought of as a separate peak, but geologically it's a cone of Tongariro, and its most active vent: more than seventy eruptions since 1839, the last from 1973 to 1975. Other vents aren't asleep either. Red Crater last erupted ash in 1926 and still has active steam vents, and Te Māri Craters erupted in 2012, for the first time since 1897. Water has filled old explosion craters to make Blue Lake and the Emerald Lakes, and the Tongariro Alpine Crossing walk passes between Tongariro and Ngāuruhoe. In 1887, Te Heuheu Tukino the Fourth, Horonuku, paramount chief of Ngāti Tūwharetoa, set these mountains aside, literally 'made sacred', and they became the heart of Tongariro National Park: New Zealand's first national park and one of the earliest in the world. Today it's a dual World Heritage Site, for both its natural and its cultural values. Peter Jackson also filmed parts of The Lord of the Rings here.",
+  "sources": [
+   {
+    "title": "Mount Tongariro (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mount_Tongariro",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [
+   "A distant landmark: it may be in cloud."
+  ],
+  "maori": true,
+  "maori_note": "The 1887 Ngāti Tūwharetoa story is from the English Wikipedia article. Not yet checked against Ngāti Tūwharetoa or Te Ara sources."
+ },
+ {
+  "id": "pihanga-Q7193481",
+  "key": "Q7193481",
+  "name": "Pihanga",
+  "lat": -39.041333,
+  "lon": 175.768694,
+  "along_m": 320855,
+  "along_s": 15424,
+  "side": "left",
+  "offset_m": 3931,
+  "kind": "place",
+  "hook_text": "Coming up on your left: Pihanga, the bush-covered mountain at the centre of a great Māori story of the central North Island. Two mountains fought over her.",
+  "story_text": "Pihanga is an old volcano, thirteen hundred and twenty-six metres high, standing between Tongariro and Lake Taupō. It last erupted more than twenty thousand years ago, and what looks like a large crater is really the work of erosion. Its slopes are covered in native bush, and since 1975 it has been part of Tongariro National Park. In Māori tradition, Pihanga is the female mountain over whom Taranaki and Tongariro fought, back when Taranaki still stood among the mountains of the central North Island. Tongariro won. Taranaki was banished to the west coast, and as he went he carved out features such as the Whanganui and Pātea rivers and the Ngaere swamp. Pihanga has her own guardians too. Within Ngāti Tūwharetoa, the Matapuna people have traditionally been keepers of the water and protectors of the mountain, whose waters feed catchments across a wide sweep of the North Island. Some chiefs were given the honour of burial on the mountain.",
+  "sources": [
+   {
+    "title": "Pihanga (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pihanga",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [
+   "The Matapuna section of the Wikipedia article is thinly sourced; please check it."
+  ],
+  "maori": true,
+  "maori_note": "Māori tradition as summarised in English Wikipedia. Tellings vary between iwi; not yet checked with Ngāti Tūwharetoa or Te Ara sources."
+ },
+ {
+  "id": "lake-taup-Q199903",
+  "key": "Q199903",
+  "name": "Lake Taupō",
+  "lat": -38.816666666,
+  "lon": 175.916666666,
+  "along_m": 343583,
+  "along_s": 16748,
+  "side": "left",
+  "offset_m": 8462,
+  "kind": "place",
+  "hook_text": "Look out to your left: Lake Taupō, the largest lake in New Zealand. It fills the crater of a supervolcano whose eruption, twenty-five thousand years ago, was the biggest on Earth in seventy thousand years.",
+  "story_text": "Lake Taupō, Taupō-nui-a-Tia, covers more than six hundred square kilometres, with a shoreline of almost two hundred kilometres and depths of up to a hundred and eighty-six metres. It's the largest lake in New Zealand. And it is a volcano. About twenty-five thousand six hundred years ago, the Oruanui eruption threw out around eleven hundred and seventy cubic kilometres of material, the largest known eruption anywhere in the world in the last seventy thousand years. Several hundred square kilometres of land collapsed to form a caldera. Over time it filled with water, until the lake overflowed in a huge outburst flood. According to the geological record, the volcano has erupted twenty-nine times in the last thirty thousand years. Today the lake is tamer. Its outflow is the Waikato River, New Zealand's longest, and gates built in 1940 and 41 control the lake level for the eight hydro dams downstream. It's also a famous trout fishery, stocked with introduced brown and rainbow trout.",
+  "sources": [
+   {
+    "title": "Lake Taupō (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lake_Taupō",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "the-hatepe-eruption-Q3775494",
+  "key": "Q3775494",
+  "name": "The Hatepe eruption",
+  "lat": -38.854,
+  "lon": 176.012,
+  "along_m": 350731,
+  "along_s": 17263,
+  "side": "left",
+  "offset_m": 295,
+  "kind": "place",
+  "hook_text": "Coming up: Hatepe, the name geologists give to Taupō's last great eruption, around the year 232. In six or seven minutes, it threw out more than thirty cubic kilometres of rock and ash.",
+  "story_text": "Around the year 232, on what the evidence suggests was an autumn afternoon, the Taupō volcano erupted. Over several stages it threw out somewhere between forty-five and a hundred and five cubic kilometres of material, more than thirty of them in just six or seven minutes. It was one of the largest eruptions anywhere in the last five thousand years. Its climax was a huge pyroclastic flow, moving at close to the speed of sound. It climbed more than fifteen hundred metres, right over the Kaimanawa Ranges and Mount Tongariro, and buried the land for eighty kilometres around. Only Ruapehu was high enough to turn it aside. For forty kilometres around, all life was wiped out. The eruption column punched into the stratosphere, leaving traces in ice cores in Greenland and Antarctica, and within a few years of it, the sky was recorded as red over Rome and China. Yet no one here saw it. People didn't settle New Zealand until more than a thousand years later. Afterwards, the emptied lake may have taken thirty years to refill, and it was larger than before.",
+  "sources": [
+   {
+    "title": "Hatepe eruption (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hatepe_eruption",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   },
+   {
+    "title": "Lake Taupō (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lake_Taupō",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   },
+   {
+    "title": "Taupō Volcano (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Taupō_Volcano",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [
+   "The date is approximate: 232 CE, plus or minus about ten years.",
+   "The red-sky link is described in the source as a possible correlation."
+  ],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "huka-falls-Q38477",
+  "key": "Q38477",
+  "name": "Huka Falls",
+  "lat": -38.650917,
+  "lon": 176.089972,
+  "along_m": 378894,
+  "along_s": 19022,
+  "side": "right",
+  "offset_m": 2423,
+  "kind": "place",
+  "hook_text": "Coming up on your right: Huka Falls, where the whole Waikato River squeezes from about a hundred metres wide into a canyon just fifteen metres across.",
+  "story_text": "Just downstream of Lake Taupō, the Waikato River does something dramatic. A few hundred metres above Huka Falls, it narrows from about a hundred metres wide into a canyon only fifteen metres across, cut into lake-bed sediments laid down before the great Oruanui eruption. Through that gap pours, often, close to two hundred and twenty cubic metres of water every second, which makes this one of the highest-flowing waterfalls in the world. First comes a set of small falls dropping about eight metres, then a final plunge of six metres, raised to an effective eleven by the depth of the water. The flow isn't entirely natural any more. The power company Mercury sets it with the Taupō control gates, anywhere between fifty and three hundred and nineteen cubic metres a second, and the regional council decides the flows when the river downstream is in flood.",
+  "sources": [
+   {
+    "title": "Huka Falls (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Huka_Falls",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "taup-shakes-1922-19856839",
+  "key": "pp:19856839",
+  "name": "Taupō shakes, 1922",
+  "lat": -38.585348,
+  "lon": 176.019675,
+  "along_m": 388241,
+  "along_s": 19463,
+  "side": "left",
+  "offset_m": 0,
+  "kind": "paperspast",
+  "hook_text": "Coming up: the country north of Taupō. In 1922, after a sharp earthquake, two pig hunters watched dozens of water fountains burst out of the ground here.",
+  "story_text": "In June and July 1922 Taupō was shaken by earthquake after earthquake. Professor Marsden of Victoria College came up with specially built seismographs, and found the shocks were coming from about three miles down, under the country west and north-west of Taupō. What stood out, he said, wasn't their violence, but that they kept coming, series after series. Fissures opened at Oruanui. Then came the strangest report. The Auckland Herald's Taupō correspondent wrote that two local men were out pig hunting near Whakaipo Bay, about four miles from town, when a sharp shock hit at twenty-seven minutes past ten. A few minutes later, out on the flat, columns of discoloured water suddenly spouted out of the ground. Some were as high as a shotgun, which is how the astonished men measured them. Then more broke out nearby, and soon there were dozens of them, with hundreds more spurting up in the shallows by the beach. The water was cold and tasted perfectly ordinary. The hunters knew because their pig dogs happily lapped from the tops of the smaller spouts, as if they'd been using drinking fountains all their lives. By the time the men rode home, the gushers had stopped.",
+  "sources": [
+   {
+    "title": "Taupo Shakes. Evening Post, 28 June 1922",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/EP19220628.2.64",
+    "licence": "Papers Past, National Library of NZ: no known copyright restrictions"
+   },
+   {
+    "title": "A Remarkable Sight. Evening Post, 14 July 1922",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/EP19220714.2.47.2",
+    "licence": "Papers Past, National Library of NZ: no known copyright restrictions"
+   }
+  ],
+  "flags": [
+   "The two articles are from different weeks of the same 1922 earthquake swarm; I've joined them in one story."
+  ],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "hatupatu-s-rock-79307828",
+  "key": "Q79307828",
+  "name": "Hatupatu's rock",
+  "lat": -38.379029,
+  "lon": 176.002355,
+  "along_m": 415397,
+  "along_s": 20686,
+  "side": "right",
+  "offset_m": 18,
+  "kind": "place",
+  "hook_text": "Coming up, right beside the highway: Te Kōhatu o Hatupatu, Hatupatu's rock. In legend, it opened up to hide the young chief from the bird-woman Kurangaituku.",
+  "story_text": "Hatupatu was a rangatira of Te Arawa, who came from Hawaiki on the Arawa canoe. As the story goes, he was out bird-hunting with his older brothers, who constantly teased him. He raided their storehouse and faked an attack, again and again, until they caught him out and killed him. His parents sent a fly to find him, and it brought him back to life. Soon after, out hunting, he met Kurangaituku: a monstrous woman with winged arms, feathers all over her body, and long lips she used like spears to catch birds. She took him back to her cave, full of treasures, and kept him as her husband. One day, while she was away, he made his escape. A bird got away and warned her, and with a special karakia she covered the ground back to her cave in just three steps. As she closed in, Hatupatu reached a large rock. He recited a karakia of his own, the rock opened, and he hid inside. This is that rock. Once she had passed, he fled on towards Rotorua, and at Whakarewarewa she fell into a hot pool and died. There's another side to the story. From a Raukawa perspective, says the Raukawa historian Huirama Te Hiko, Hatupatu was hunting illegally on Raukawa land, and in their version Kurangaituku found him injured and nursed him back to health.",
+  "sources": [
+   {
+    "title": "Hatupatu (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hatupatu",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   },
+   {
+    "title": "Te Kohatu o Hatupatu, Heritage New Zealand List no. 9505",
+    "url": "https://www.heritage.org.nz/list-details/9505/9505",
+    "licence": "Heritage New Zealand List entry"
+   }
+  ],
+  "flags": [],
+  "maori": true,
+  "maori_note": "A Te Arawa tradition, with the Raukawa view noted, retold from English Wikipedia. The rock is a registered wāhi tapu. Not yet checked with Te Arawa or Raukawa sources.",
+  "hook_audio": "audio/hatupatu-s-rock-79307828_hook.mp3",
+  "story_audio": "audio/hatupatu-s-rock-79307828_story.mp3"
+ },
+ {
+  "id": "tokoroa-Q112685",
+  "key": "Q112685",
+  "name": "Tokoroa",
+  "lat": -38.22,
+  "lon": 175.872,
+  "along_m": 439279,
+  "along_s": 21790,
+  "side": "left",
+  "offset_m": 185,
+  "kind": "place",
+  "hook_text": "Coming up: Tokoroa. In 1948 it had eleven hundred people. By the early 1970s it had more than twenty thousand, enough to count as a city, and it was mostly thanks to pine trees.",
+  "story_text": "Tokoroa takes its name from a chief of Ngāti Kahupungapunga, killed by Raukawa around 1600 at the siege of Pōhaturoa, near Ātiamuri. The modern town is one of the youngest in New Zealand, started around 1917 by a land company as a farming district. But the pumice soils let the farmers down. Livestock suffered from what was called bush sickness, later traced to a lack of cobalt, and only once that was fixed in the 1930s did cattle farming pay. Meanwhile, between 1925 and 1935, Pinus radiata was planted as a commercial crop, and the pines didn't mind the poor soil at all. As those forests matured, Tokoroa became the home town for workers at the Kinleith timber, pulp and paper mill, about eight kilometres to the south. It grew astonishingly fast: from eleven hundred people in 1948 to more than twenty thousand by the early 1970s, for a time enough to be officially deemed a city. From the 1980s the mill was cut back, other industries closed, and the population fell.",
+  "sources": [
+   {
+    "title": "Tokoroa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tokoroa",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [],
+  "maori": true,
+  "maori_note": "The origin of the name is from the English Wikipedia article. Not yet checked with Raukawa sources."
+ },
+ {
+  "id": "the-put-ruru-bush-tram-14817115",
+  "key": "pp:14817115",
+  "name": "The Putāruru bush tram",
+  "lat": -38.053,
+  "lon": 175.78,
+  "along_m": 462213,
+  "along_s": 22924,
+  "side": "left",
+  "offset_m": 0,
+  "kind": "paperspast",
+  "hook_text": "Coming up: Putāruru. A timber company's railway once ran from here to Mokai. In 1911 its locomotive turned three somersaults, with the crew still inside.",
+  "story_text": "In February 1911 a Press Association message from Auckland reported what it called a thrilling adventure. The locomotive pulling the Taupo Totara Timber Company's train, on its line from Putāruru to Mokai, had capsized on the Saturday night, on a stretch of track known as the corkscrew. It turned three complete somersaults, with the driver and the fireman still in the cab, and the paper thought it a miracle that they weren't killed outright. They didn't escape unhurt: the fireman fractured his skull, and the driver was badly scalded. The fireman was taken to hospital in Hamilton.",
+  "sources": [
+   {
+    "title": "A Thrilling Adventure. Poverty Bay Herald, 21 February 1911",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/PBH19110221.2.29",
+    "licence": "Papers Past, National Library of NZ: no known copyright restrictions"
+   }
+  ],
+  "flags": [],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "t-rau-Q2436180",
+  "key": "Q2436180",
+  "name": "Tīrau",
+  "lat": -37.978,
+  "lon": 175.757,
+  "along_m": 473216,
+  "along_s": 23600,
+  "side": "left",
+  "offset_m": 8,
+  "kind": "place",
+  "hook_text": "Coming up: Tīrau, the self-styled corrugated capital of the world. Its information centre is a giant dog made of corrugated iron.",
+  "story_text": "Tīrau means 'many cabbage trees', and it's named after a hill near the town. But it began as Oxford, the name given in 1881 to a planned township, possibly as a sister town to Cambridge. It never quite took off. The Oxford Royal Hotel opened in April 1881, and by September there was still just the hotel and a store. When James Anthony Froude came through in 1886, he described a single inn, surrounded by desert. Because of confusion with Oxford in Canterbury, the county council asked for a new name, and on the twenty-third of May 1896, Oxford became Tirau. It only gained its macron in 2019. Its modern fortune comes from sitting at the junction of three state highways, and from corrugated iron. The local artist Steven Clothier has decorated the church and many shops with corrugated iron sculptures, and two whole buildings are made of it: the information centre, shaped like a giant dog, and next door, a building shaped like a ewe and a ram.",
+  "sources": [
+   {
+    "title": "Tīrau (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tīrau",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "horahora-the-drowned-power-station-Q5902511",
+  "key": "Q5902511",
+  "name": "Horahora, the drowned power station",
+  "lat": -37.9522,
+  "lon": 175.657,
+  "along_m": 485710,
+  "along_s": 24207,
+  "side": "left",
+  "offset_m": 593,
+  "kind": "place",
+  "hook_text": "Coming up on your left, under the waters of Lake Karapiro: Horahora, once the biggest power station in New Zealand. Its generators were still spinning as the lake rose over them.",
+  "story_text": "Horahora was New Zealand's first large-scale power station. The Waihi gold mining company built it between 1910 and 1913 to power its mine at Waihi, about eighty kilometres away, and the building work carried on right through the Waihi miners' strike. When it opened in October 1913, it was the largest generating plant in the country. The government bought it in 1919 and began supplying Cambridge, Hamilton and the farms around them, and after an upgrade in 1926, the Bay of Plenty and Auckland too. So when something went wrong, a lot of people noticed. At about five to eight on the evening of the first of September 1928, fire broke out in the workshop and oil store and spread to the transformer house, blacking out the entire upper North Island. Then came Karapiro. A bigger dam was built downstream, and in April 1947 its lake rose over Horahora. Because of power shortages, the old station kept generating until the last possible day, the fourth of April. The turbines and generators were left in place, and to the amusement of onlookers, two generators kept on spinning, thrashing the rising water, until it had almost covered them.",
+  "sources": [
+   {
+    "title": "Horahora Power Station (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Horahora_Power_Station",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "cambridge-Q1028261",
+  "key": "Q1028261",
+  "name": "Cambridge",
+  "lat": -37.883333333,
+  "lon": 175.466666666,
+  "along_m": 506038,
+  "along_s": 25225,
+  "side": "left",
+  "offset_m": 17,
+  "kind": "place",
+  "hook_text": "Coming up: Cambridge, the town of trees and champions. It began in 1864 as a settlement of soldiers from the Waikato Militia.",
+  "story_text": "Cambridge was founded in 1864, when the 3rd Regiment of the Waikato Militia was settled here after the invasion of the Waikato. It was named after Prince George, Duke of Cambridge, then commander-in-chief of the British Army, and its Māori name, Kemureti, is a transliteration of Cambridge. Electric street lights came on in 1922. Today it calls itself the town of trees and champions, and the champions part is well earned. Cambridge is known as New Zealand's equine capital, home to thoroughbred studs and stables that have produced champion racehorses and show jumpers. Nearby Lake Karapiro is one of the world's top rowing lakes. It hosted the 2010 World Rowing Championships, and it has produced world champions such as Mahé Drysdale and the Evers-Swindell twins, Georgina and Caroline. And in 2014 the town's velodrome was opened by William and Catherine, the Duke and Duchess of Cambridge.",
+  "sources": [
+   {
+    "title": "Cambridge, New Zealand (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cambridge,_New_Zealand",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [
+   "SH1 now bypasses the town centre on the Waikato Expressway; the story still plays as you pass."
+  ],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "the-saurian-monster-28104178",
+  "key": "pp:28104178",
+  "name": "The saurian monster",
+  "lat": -37.828,
+  "lon": 175.356,
+  "along_m": 518821,
+  "along_s": 25812,
+  "side": "left",
+  "offset_m": 0,
+  "kind": "paperspast",
+  "hook_text": "Coming up: the Cambridge and Tamahere farmland. In 1887 something big ate a dead horse here, and the papers called it a saurian monster.",
+  "story_text": "In May 1887 the Waikato Times, and then the Auckland Star, reported fresh sightings of a mysterious monster. At Mr Charles Paton's farm in Scotchman Valley, on the far side of the Maungakawa hills from Cambridge, a draught horse had died, and its body was left in a paddock by a creek. Next morning it had been partly eaten, evidently by some large four-legged animal. Some of the bigger bones were crunched, and the carcass had been dragged round, as if something had tried to pull it into the creek by the neck. A few nights later the farm's manager, a man named Richardson, was woken by the dogs barking. He got a gun and went out, but found the dogs had retreated under the house, so he thought it best to retreat inside as well. In the morning there were footprints: a very large pad, with three marks in front of it, like the tracks of an earlier Hamilton monster. Some children who had gone out to catch eels said they had seen it too. A party went out, armed to the teeth, to lie in wait. And an Auckland showman was said to be waiting at Tamahere, hoping to buy the monster and put it on display, if they caught it.",
+  "sources": [
+   {
+    "title": "That Saurian Monster. Auckland Star, 6 May 1887",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/AS18870506.2.26",
+    "licence": "Papers Past, National Library of NZ: no known copyright restrictions"
+   }
+  ],
+  "flags": [
+   "The scan is very messy; several names and words are guesses (e.g. 'three marks in front' may be 'three toes').",
+   "'Auckland showman' is my reading of a damaged line."
+  ],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "the-hamilton-east-elopement-p4024589",
+  "key": "pp:4024589",
+  "name": "The Hamilton East elopement",
+  "lat": -37.783333333,
+  "lon": 175.283333333,
+  "along_m": 528269,
+  "along_s": 26500,
+  "side": "left",
+  "offset_m": 0,
+  "kind": "paperspast",
+  "hook_text": "Coming up: Hamilton. In 1877 a young couple eloped from Hamilton East, and at Taupiri station they came face to face with her father's train.",
+  "story_text": "In August 1877 Hamilton was talking about an elopement. A girl from Hamilton East, over sixteen but too young to marry without her father's consent, had a sweetheart her father didn't approve of. Her father later gave the Auckland Star a letter he found in her trunk. In it, young Yelverton O'Connell set out the plan: sleeping powders in the family teapot, one for the dog in its milk, and her window oiled every day so it wouldn't creak. She wrote back that she couldn't do it while her father was alive. Then, a few days later, with her father safely sitting in a public meeting, she went out of the window anyway, and they rode north through the night to Taupiri. The father set off in hot pursuit, and caught the train to Auckland. At Taupiri, the runaways were walking onto the platform, tickets in hand, when they saw him, sitting in one of the carriages. The train was already moving. He saw them too late, and could only telegraph back from Mercer. He had a warrant issued against O'Connell for, of all things, stealing the Highway Board's boat, which had gone missing that night and then turned up again. The Waikato Times thought the wisest thing would have been to send after the young couple not a constable with a warrant, but a parson with a special licence.",
+  "sources": [
+   {
+    "title": "The Hamilton East Elopement. Waikato Times, 18 August 1877",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/WT18770818.2.12",
+    "licence": "Papers Past, National Library of NZ: no known copyright restrictions"
+   },
+   {
+    "title": "The Elopement So-Called. Auckland Star, 24 August 1877",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/AS18770824.2.19",
+    "licence": "Papers Past, National Library of NZ: no known copyright restrictions"
+   }
+  ],
+  "flags": [
+   "The Waikato Times account of who approved of which suitor is hard to read in the scan; I've kept to the clear parts.",
+   "The order of the letters and the elopement night is my reading of the dates (letters 10 and 11 August)."
+  ],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "the-huntly-rail-bridge-bombing-29025530",
+  "key": "Q29025530",
+  "name": "The Huntly rail bridge bombing",
+  "lat": -37.56078,
+  "lon": 175.156574,
+  "along_m": 557149,
+  "along_s": 28070,
+  "side": "left",
+  "offset_m": 2882,
+  "kind": "place",
+  "hook_text": "Coming up on your left: Huntly. At three o'clock one morning in 1951, someone blew up a railway bridge near here. A few hours later, a passenger train rolled across it.",
+  "story_text": "In 1951, New Zealand was in the grip of the waterfront dispute. Watersiders had imposed an overtime ban, the government had declared a state of national emergency, and most Waikato coal miners had walked out in support. At around three in the morning on the thirtieth of April, six sticks of gelignite went off on a railway bridge on the Glen Afton branch line, about three miles from Huntly. People heard the bang as far away as town, and some of the men boarding the half-past-seven train to the coalfields were talking about it. But the train crew had no idea. As they rounded a bend, the driver saw sleepers laid across the track as a warning, and braked hard. The engine hit the sleepers and crossed the bridge, which rocked noticeably, and the train stopped with the guard's van still on it. Only then did the crew realise the bridge had been bombed. They reckoned most of the weight had already crossed safely, so they carried on, checking every remaining bridge before crossing it. Why did it hold? The charges had been set against the grain of the hardwood timbers, which splintered but did not give way. The Prime Minister, Sidney Holland, called it an infamous act of terrorism. No arrests were ever reported, and who did it remains unknown.",
+  "sources": [
+   {
+    "title": "Huntly rail bridge bombing (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Huntly_rail_bridge_bombing",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "rangiriri-26109966",
+  "key": "Q126109966",
+  "name": "Rangiriri",
+  "lat": -37.428,
+  "lon": 175.129,
+  "along_m": 574201,
+  "along_s": 28768,
+  "side": "right",
+  "offset_m": 153,
+  "kind": "place",
+  "hook_text": "Coming up: the earthworks of Rangiriri pā. In November 1863, about five hundred Kīngitanga defenders held off more than fourteen hundred British troops here, until a white flag changed everything.",
+  "story_text": "In 1863 British forces invaded the Waikato, and the Kīngitanga, the Māori King movement, resisted. After withdrawing from Meremere, its forces fell back to Rangiriri, where under the direction of the Waikato chief Te Wharepu they had dug a long line of trenches and earth walls between the Waikato River and Lake Kopuera, with a small, deceptively strong redoubt at its centre. On the afternoon of the twentieth of November, General Duncan Cameron's guns and two river gunboats bombarded the pā, then he sent his men in. Assault after assault on the central redoubt was driven back, and by nightfall Cameron had about a hundred and ten casualties. The defenders held on through the night, singing and chanting. At around five the next morning they raised a white flag, expecting to talk terms. Instead, Cameron demanded their weapons and took nearly two hundred men prisoner. The historian James Belich calls it a misuse of a flag of truce. About thirty-five defenders were killed, along with six women and children, and the battle cost both sides more than any other of the New Zealand Wars. The prisoners were later held on Kawau Island, and in September 1864 they escaped, paddling to the mainland with spades, shovels and boards. When State Highway 1 was built, it destroyed part of the old ditch line. In 1995 the Crown apologised for its actions in the Waikato.",
+  "sources": [
+   {
+    "title": "Battle of Rangiriri (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Rangiriri",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [],
+  "maori": true,
+  "maori_note": "Kīngitanga history retold from English Wikipedia, which draws on Belich, Cowan and others. Not yet checked against Waikato-Tainui sources."
+ },
+ {
+  "id": "meremere-26109789",
+  "key": "Q126109789",
+  "name": "Meremere",
+  "lat": -37.318,
+  "lon": 175.07,
+  "along_m": 588614,
+  "along_s": 29376,
+  "side": "right",
+  "offset_m": 316,
+  "kind": "place",
+  "hook_text": "Coming up: Meremere. In 1863 this was one end of a twenty-two kilometre Māori defensive line. A century later, its coal-fired power station was a landmark for travellers on this highway.",
+  "story_text": "From August 1863, Kīngitanga forces held back the British advance into the Waikato from what became known as the Meremere line: twenty-two kilometres of fortifications running from Pukekawa to Meremere and Paparata, commanding about two thousand square kilometres of bush, and manned by up to fifteen hundred people. At the end of October, General Cameron landed troops on the riverbank fifteen kilometres south of Meremere, ready to attack the main fortification from behind. The next day, the defenders left Meremere and fell back to their next line, at Rangiriri. Nearly a century later, Meremere became known for something else. In 1958 the government opened its first large coal-fired power station here, fed with coal carried in buckets on an aerial ropeway from the Maramarua mine. For decades it was a familiar landmark for travellers on State Highway 1. It closed in 1991.",
+  "sources": [
+   {
+    "title": "Meremere (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Meremere",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   },
+   {
+    "title": "Battle of Rangiriri (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Rangiriri",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [],
+  "maori": true,
+  "maori_note": "Kīngitanga history retold from English Wikipedia. Not yet checked against Waikato-Tainui sources."
+ },
+ {
+  "id": "p-keno-1879-was-he-dead-17317191",
+  "key": "pp:17317191",
+  "name": "Pōkeno, 1879: was he dead?",
+  "lat": -37.243,
+  "lon": 175.018,
+  "along_m": 598579,
+  "along_s": 29825,
+  "side": "left",
+  "offset_m": 0,
+  "kind": "paperspast",
+  "hook_text": "Coming up: Pōkeno. In July 1879 a funeral here was called off at the last minute, because the mourners weren't sure the man in the coffin was dead.",
+  "story_text": "In July 1879 a telegram from Mercer reported extraordinary excitement at Pōkeno. Mr Austen had died suddenly on the Monday. An inquest had been held, and the coroner had found death from heart disease. But when friends gathered at the house for the burial, someone said that Austen could not be dead. They looked again. His joints were supple, his muscles soft, his skin healthy-looking, with no discolouration at all, and his face had a fresh, blooming complexion. And yet not a limb or a muscle moved. The mourners went home, and the body was left in the coffin. Days passed. The Hawke's Bay Herald reported he still hadn't been buried; his cheeks had grown, if anything, redder. He'd had a strange presentiment that his end would come suddenly, it said, and had asked his wife to bleed him if death seemed near. His wife clung to the hope that there was still life in him, covered him with blankets, and the family and neighbours sat up with him through the night. In the end, a medical man testified that there was no possibility of a trance. Mr Austen was buried.",
+  "sources": [
+   {
+    "title": "Extraordinary Occurrence. A Funeral Interrupted. Evening Post, 11 July 1879",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/EP18790711.2.17",
+    "licence": "Papers Past, National Library of NZ: no known copyright restrictions"
+   },
+   {
+    "title": "The Supposed Case of Trance. Hawke's Bay Herald, 14 July 1879",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/HBH18790714.2.10",
+    "licence": "Papers Past, National Library of NZ: no known copyright restrictions"
+   },
+   {
+    "title": "Supposed Case of Trance near Auckland. Poverty Bay Herald, 15 July 1879",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/PBH18790715.2.14",
+    "licence": "Papers Past, National Library of NZ: no known copyright restrictions"
+   }
+  ],
+  "flags": [
+   "His name is spelt both 'Austen' and 'Austin' in the reports.",
+   "The burial is reported in the Poverty Bay Herald summary; the exact day isn't clear."
+  ],
+  "maori": false,
+  "maori_note": ""
+ },
+ {
+  "id": "maungakiekie-one-tree-hill-Q1723186",
+  "key": "Q1723186",
+  "name": "Maungakiekie / One Tree Hill",
+  "lat": -36.9,
+  "lon": 174.783055555,
+  "along_m": 644926,
+  "along_s": 31911,
+  "side": "left",
+  "offset_m": 1686,
+  "kind": "place",
+  "hook_text": "Coming up on your left: Maungakiekie, One Tree Hill, once the largest pā on the Auckland isthmus. For twenty years now, it has been a one tree hill without its one tree.",
+  "story_text": "Maungakiekie means mountain of the kiekie vine. It is a volcano that erupted about sixty-seven thousand years ago, and in pre-European times it was the largest pā on the Auckland isthmus, with terraces built in the seventeenth century by the Ngāti Awa chief Tītahi. Under Kiwi Tāmaki, paramount chief of the Waiohua confederation, the cone and its surroundings may have been home to as many as five thousand people. A sprig of tōtara was once planted on the summit, giving the hill another name: Te Tōtara-i-āhua, the tōtara that stands alone. When colonial Auckland was founded, a single tree stood near the top, which gave the hill its English name. It was cut down by a settler in 1852. In 1875 John Logan Campbell, who later gave the land around it to the public as Cornwall Park, planted Monterey pines; native trees he planted kept failing. By 1960 one pine was left. Māori activists attacked it with chainsaws in 1994, on the anniversary of the 1835 Declaration of Independence, to draw attention to injustices against Māori, and again in 2000. The tree could not recover and was removed in 2001. Then, at a dawn ceremony in June 2016, nine young tōtara and pōhutukawa were planted on the summit. One day, the strongest will be left to stand alone.",
+  "sources": [
+   {
+    "title": "Maungakiekie / One Tree Hill (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Maungakiekie_/_One_Tree_Hill",
+    "licence": "Wikipedia, CC BY-SA 4.0"
+   }
+  ],
+  "flags": [
+   "Hook says 'for twenty years now' (tree removed 2001); new trees were planted in 2016, so it's not treeless: the hook is phrased about the original lone tree."
+  ],
+  "maori": true,
+  "maori_note": "Tāmaki Māori history from the English Wikipedia article. Not yet checked with Tūpuna Maunga Authority or Ngāti Whātua sources."
+ }
+]

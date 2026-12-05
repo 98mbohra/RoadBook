@@ -4,6 +4,7 @@
 Sources: Wikidata (incl. Heritage NZ list numbers, P3728) and English Wikipedia geosearch.
 """
 import json, math, os, sys
+from urllib.parse import unquote, quote
 from common import get_json, RouteIndex
 
 SPARQL = "https://query.wikidata.org/sparql"
@@ -63,11 +64,12 @@ def wikidata(route, corridor):
                     "qid": v["item"].rsplit("/", 1)[1], "lat": lat, "lon": lon,
                     "label": v.get("label") or v.get("label_mi") or "", "label_mi": v.get("label_mi", ""),
                     "desc": v.get("desc", ""), "sitelinks": int(v["sl"]),
-                    "title": v["article"].rsplit("/wiki/", 1)[1].replace("_", " ") if "article" in v else "",
+                    "title_wd": v["article"].rsplit("/wiki/", 1)[1].replace("_", " ") if "article" in v else "",
                     "types": [t for t in v.get("types", "").split("|") if t],
                     "heritage": [t for t in v.get("heritage", "").split("|") if t],
                     "hnz": v.get("hnz", ""), "landmark": bool(extra),
                 })
+                rows[-1]["title"] = unquote(rows[-1]["title_wd"])
         print(f"  wikidata {'landmarks' if extra else 'corridor'}: {len(boxes)} boxes, {len(rows)} rows so far")
     return rows
 
@@ -149,17 +151,21 @@ def main(trip_dir, enrich=False, geo=False):
                 add(row)
     print(f"  {len(places)} places within corridor")
     if enrich:
-        titles = sorted({v["title"] for v in places.values() if v.get("title")})
-        info = wp_pages(titles, {"prop": "info|pageviews|pageprops", "pvipdays": 60,
-                                 "ppprop": "wikibase_item|disambiguation"})
-        cats = wp_pages(titles, {"prop": "categories", "clshow": "!hidden", "cllimit": "max"})
+        # batches keyed on the form first fetched (keeps earlier cached requests valid), then a small
+        # extra pass for titles that Wikidata gave URL-encoded (apostrophes, macrons)
+        raw = sorted({v.get("title_wd") or v["title"] for v in places.values() if v.get("title")})
+        fixed = sorted({v["title"] for v in places.values() if v.get("title") and v.get("title_wd") not in (None, v["title"])})
+        p_info = {"prop": "info|pageprops", "ppprop": "wikibase_item|disambiguation"}
+        p_cats = {"prop": "categories", "clshow": "!hidden", "cllimit": "max"}
+        info, cats = wp_pages(raw, p_info), wp_pages(raw, p_cats)
+        info.update(wp_pages(fixed, p_info))
+        cats.update(wp_pages(fixed, p_cats))
         for v in places.values():
             t = v.get("title")
             if not t:
                 continue
             pi, pc = info.get(t, {}), cats.get(t, {})
             v["length"] = pi.get("length", 0)
-            v["views60"] = sum(x or 0 for x in pi.get("pageviews", {}).values())
             v["categories"] = [c["title"].removeprefix("Category:") for c in pc.get("categories", [])]
             v["disambiguation"] = "disambiguation" in pi.get("pageprops", {})
             v["qid"] = v.get("qid") or pi.get("pageprops", {}).get("wikibase_item", "")
@@ -173,16 +179,35 @@ def main(trip_dir, enrich=False, geo=False):
           f"{n_lm} distant landmarks){' + Wikipedia signals' if enrich else ''}")
 
 
+def pageviews(trip_dir, keys):
+    """Monthly page views (last 12 months) for a shortlist only - one request per article."""
+    path = os.path.join(trip_dir, "candidates.json")
+    cands = json.load(open(path))
+    for v in cands:
+        if (v.get("qid") or v.get("title")) in keys and v.get("title"):
+            t = v["title"].replace(" ", "_")
+            try:
+                r = get_json("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/"
+                             f"all-access/user/{quote(t, safe='')}/monthly/20251201/20261130")
+                v["views_year"] = sum(i["views"] for i in r.get("items", []))
+            except Exception as e:
+                print("   pageviews failed:", t, e)
+    json.dump(cands, open(path, "w"), ensure_ascii=False, indent=0)
+
+
 def project_far(ix, lat, lon):
     """Projection for points beyond the index grid (big landmarks): brute force over route."""
     best = None
-    for i in range(0, len(ix.pts), 5):
+    for i in range(0, len(ix.pts) - 1, 5):
         a = ix.pts[i]
         d = math.hypot((lon - a[1]) * ix.kx, (lat - a[0]) * ix.ky)
         if best is None or d < best[0]:
-            best = (d, a)
-    d, a = best
-    return {"offset_m": round(d), "along_m": a[2], "along_s": a[3], "side": "far"}
+            best = (d, i)
+    d, i = best
+    a, b = ix.pts[i], ix.pts[min(i + 5, len(ix.pts) - 1)]
+    dx, dy = (b[1] - a[1]) * ix.kx, (b[0] - a[0]) * ix.ky
+    cross = dx * ((lat - a[0]) * ix.ky) - dy * ((lon - a[1]) * ix.kx)
+    return {"offset_m": round(d), "along_m": a[2], "along_s": a[3], "side": "left" if cross > 0 else "right"}
 
 
 if __name__ == "__main__":

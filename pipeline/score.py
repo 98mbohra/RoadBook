@@ -9,12 +9,13 @@ import json, math, os, re, sys
 BOOST = {  # regex over categories/description/types -> points
     r"disaster|accident|crash|derail|collapse|explosion|fire of|tragedy": 4,
     r"earthquake|eruption|lahar|volcan|geotherm|hot spring|tsunami|flood": 3,
-    r"battle|war\b|wars\b|massacre|siege|pā\b|fortif|military|army|camp": 3,
+    r"battle|massacre|siege|\bpā\b|\bpa\b|fortif|redoubt|stockade|invasion|new zealand wars": 3,
     r"murder|crime|prison|gaol|execution|hanging|ghost|haunted|mystery|legend|myth": 3,
     r"filming location|film location|films shot|set in": 3,
     r"shipwreck|lighthouse|tunnel|viaduct|bridge|spiral": 2,
     r"category 1|historic place|heritage|listed": 2,
-    r"museum|memorial|monument|statue|cemetery|meeting house|marae|church": 1,
+    r"museum|monument|cemetery|meeting house|marae|whare|observatory": 1,
+    r"war memorial|cenotaph|memorial gate|church|cathedral|chapel": 0.3,
     r"largest|longest|highest|first|oldest|only|world": 1,
     r"novelty|roadside attraction|giant|big things": 3,
 }
@@ -45,7 +46,7 @@ def score(v):
     t = text_of(v)
     for pat, pts in list(BOOST.items()) + list(PENALTY.items()):
         if re.search(pat, t):
-            s += pts; why.append(f"{pat.split('|')[0].strip(chr(92)+'b()')}{pts:+d}")
+            s += pts; why.append(f"{pat.split('|')[0].strip(chr(92)+'b()')}{pts:+g}")
     if v.get("landmark") or v.get("side") == "far":
         s += 1
     if v["offset_m"] > 1500 and not v.get("landmark"):
@@ -53,20 +54,30 @@ def score(v):
     return round(s, 2), why
 
 
-def main(trip_dir, n=300):
+def main(trip_dir, per_slot=8):
+    cfg = json.load(open(os.path.join(trip_dir, "trip.json")))
+    slot_s = cfg.get("spacing_min", 12) * 60
     c = json.load(open(os.path.join(trip_dir, "candidates.json")))
     for v in c:
         v["score"], v["why"] = score(v)
     c.sort(key=lambda v: -v["score"])
     json.dump(c, open(os.path.join(trip_dir, "scored.json"), "w"), ensure_ascii=False, indent=0)
+    # shortlist: the best few in every slot of driving time, so quiet rural stretches get candidates too
+    taken, short = {}, []
+    for v in c:
+        slot = v["along_s"] // slot_s
+        if v["score"] > 0 and taken.get(slot, 0) < per_slot:
+            taken[slot] = taken.get(slot, 0) + 1
+            short.append(v)
+    short.sort(key=lambda v: v["along_s"])
     with open(os.path.join(trip_dir, "shortlist.tsv"), "w") as f:
-        for v in c[:n]:
+        for v in short:
             cats = "; ".join(x for x in v.get("categories", []) if not re.search(r"articles|pages|wikidata|coordinates", x, re.I))[:160]
             f.write("\t".join(str(x) for x in [v["qid"] or v.get("title"), v["score"], f"{v['along_m']//1000}km",
                     v["side"], f"{v['offset_m']}m", v.get("label") or v.get("title"), v.get("desc", "")[:80],
                     ",".join(v.get("types", []))[:60], v.get("views60", 0), cats]) + "\n")
-    print(f"scored {len(c)}; top {n} -> shortlist.tsv")
+    print(f"scored {len(c)}; shortlist {len(short)} ({per_slot} per {slot_s // 60}-min slot) -> shortlist.tsv")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 300)
+    main(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 8)

@@ -1,0 +1,5 @@
+requests
+numpy
+kokoro-onnx      # narration (open-weight Kokoro voice, runs offline on CPU)
+english-words    # helps tell te reo place names from English words
+# also needs ffmpeg on the PATH (MP3 encoding)

@@ -1,0 +1,1411 @@
+[
+ {
+  "qid": "Q6376474",
+  "lat": -41.270164,
+  "lon": 174.77992,
+  "label": "Katherine Mansfield Birthplace",
+  "label_mi": "",
+  "desc": "historic house in Wellington, New Zealand",
+  "sitelinks": 4,
+  "title_wd": "Katherine Mansfield House and Garden",
+  "types": [
+   "birth house",
+   "single-family detached home",
+   "nonprofit organization",
+   "museum"
+  ],
+  "heritage": [
+   "Heritage New Zealand Category 1 historic place listing"
+  ],
+  "hnz": "4428",
+  "landmark": false,
+  "title": "Katherine Mansfield House and Garden",
+  "offset_m": 29,
+  "along_m": 3130,
+  "along_s": 250,
+  "side": "left",
+  "length": 10259,
+  "categories": [
+   "1880s architecture in New Zealand",
+   "Birthplaces of individual people",
+   "Buildings and structures in Wellington City",
+   "Heritage New Zealand Category 1 historic places in the Wellington Region",
+   "Historic house museums in New Zealand",
+   "Historic houses in New Zealand",
+   "Houses completed in 1888",
+   "Italianate architecture in New Zealand",
+   "Katherine Mansfield",
+   "Monuments and memorials in Wellington City",
+   "Museums in Wellington City",
+   "Physical museums with virtual catalogues and exhibits",
+   "Wooden buildings and structures in New Zealand"
+  ],
+  "disambiguation": false,
+  "score": 9.1,
+  "why": [
+   "heritage",
+   "category 1+2",
+   "museum+1"
+  ],
+  "key": "Q6376474",
+  "kind": "place",
+  "rating": 7,
+  "note": "Katherine Mansfield's birthplace"
+ },
+ {
+  "qid": "Q7230109",
+  "lat": -41.140387,
+  "lon": 174.831619,
+  "label": "Porirua Lunatic Asylum",
+  "label_mi": "",
+  "desc": "historic building in Porirua, New Zealand",
+  "sitelinks": 2,
+  "title_wd": "Porirua Lunatic Asylum",
+  "types": [
+   "former hospital",
+   "museum"
+  ],
+  "heritage": [
+   "Heritage New Zealand Category 1 historic place listing"
+  ],
+  "hnz": "7444",
+  "landmark": false,
+  "title": "Porirua Lunatic Asylum",
+  "offset_m": 1650,
+  "along_m": 19092,
+  "along_s": 991,
+  "side": "left",
+  "length": 6852,
+  "categories": [
+   "1970s disestablishments",
+   "Buildings and structures in Porirua",
+   "Defunct hospitals in New Zealand",
+   "Former psychiatric hospitals",
+   "Hospital museums",
+   "Hospitals established in 1887",
+   "Houses completed in 1887",
+   "Museums in the Wellington Region",
+   "Psychiatric hospitals in New Zealand",
+   "Science museums in New Zealand"
+  ],
+  "disambiguation": false,
+  "score": 8.11,
+  "why": [
+   "heritage",
+   "category 1+2",
+   "museum+1"
+  ],
+  "key": "Q7230109",
+  "kind": "place",
+  "rating": 7,
+  "note": "Porirua Lunatic Asylum"
+ },
+ {
+  "qid": "Q4870427",
+  "lat": -41.051978,
+  "lon": 174.93747,
+  "label": "Battle of Battle Hill",
+  "label_mi": "",
+  "desc": "1846 battle of the New Zealand Wars",
+  "sitelinks": 2,
+  "title_wd": "Battle of Battle Hill",
+  "types": [
+   "battle"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": false,
+  "title": "Battle of Battle Hill",
+  "offset_m": 992,
+  "along_m": 35132,
+  "along_s": 1647,
+  "side": "left",
+  "length": 5859,
+  "categories": [
+   "1846 conflicts",
+   "1846 in New Zealand",
+   "Battles of the New Zealand Wars"
+  ],
+  "disambiguation": false,
+  "score": 6.55,
+  "why": [
+   "attle+3"
+  ],
+  "key": "Q4870427",
+  "kind": "place",
+  "rating": 8,
+  "note": "Battle of Battle Hill 1846"
+ },
+ {
+  "qid": "Q122912648",
+  "lat": -40.920277777,
+  "lon": 175.004166666,
+  "label": "1936 Paraparaumu train wreck",
+  "label_mi": "",
+  "desc": "train derailment in New Zealand",
+  "sitelinks": 3,
+  "title_wd": "1936 Paraparaumu train wreck",
+  "types": [
+   "derailment"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": false,
+  "title": "1936 Paraparaumu train wreck",
+  "offset_m": 1089,
+  "along_m": 51100,
+  "along_s": 2315,
+  "side": "right",
+  "length": 7064,
+  "categories": [
+   "1936 disasters in New Zealand",
+   "Derailments in New Zealand",
+   "History of the Wellington Region",
+   "Paraparaumu",
+   "Rail transport in the Wellington Region",
+   "Railway accidents in 1936"
+  ],
+  "disambiguation": false,
+  "score": 7.81,
+  "why": [
+   "disaster+4"
+  ],
+  "key": "Q122912648",
+  "kind": "place",
+  "rating": 7,
+  "note": "1936 Paraparaumu train wreck"
+ },
+ {
+  "qid": "Q120999204",
+  "lat": -40.796045,
+  "lon": 175.12779,
+  "label": "Mirek Smíšek Beehive Kilns",
+  "label_mi": "",
+  "desc": "kilns in Te Horo, New Zealand",
+  "sitelinks": 0,
+  "title_wd": "",
+  "types": [
+   "kiln"
+  ],
+  "heritage": [
+   "Heritage New Zealand Category 2 historic place listing"
+  ],
+  "hnz": "9722",
+  "landmark": false,
+  "title": "",
+  "offset_m": 64,
+  "along_m": 69825,
+  "along_s": 3081,
+  "side": "right",
+  "score": 4.0,
+  "why": [
+   "heritage",
+   "category 1+2"
+  ],
+  "key": "Q120999204",
+  "kind": "place",
+  "rating": 7,
+  "note": "Smíšek beehive kilns, Te Horo"
+ },
+ {
+  "qid": "Q497196",
+  "lat": -40.8,
+  "lon": 175.4,
+  "label": "Tararua Range",
+  "label_mi": "Tararua",
+  "desc": "mountain range in New Zealand",
+  "sitelinks": 10,
+  "title_wd": "Tararua Range",
+  "types": [
+   "mountain range"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": true,
+  "title": "Tararua Range",
+  "offset_m": 18249,
+  "along_m": 81102,
+  "along_s": 3623,
+  "side": "right",
+  "length": 15680,
+  "categories": [
+   "Kāpiti Coast District",
+   "Landforms of Manawatū-Whanganui",
+   "Landforms of the Wellington Region",
+   "Mountain ranges of New Zealand",
+   "Tararua Range"
+  ],
+  "disambiguation": false,
+  "score": 5.78,
+  "why": [],
+  "key": "Q497196",
+  "kind": "place",
+  "rating": 5,
+  "note": "Tararua Range"
+ },
+ {
+  "qid": "Q2545177",
+  "lat": -40.61,
+  "lon": 175.2547,
+  "label": "Lake Horowhenua",
+  "label_mi": "Punahau",
+  "desc": "lake in New Zealand",
+  "sitelinks": 6,
+  "title_wd": "Lake Horowhenua",
+  "types": [
+   "lake"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": true,
+  "title": "Lake Horowhenua",
+  "offset_m": 3020,
+  "along_m": 93480,
+  "along_s": 4373,
+  "side": "left",
+  "length": 4629,
+  "categories": [
+   "Lakes of Manawatū-Whanganui",
+   "Levin, New Zealand",
+   "Manawatū-Whanganui geography stubs"
+  ],
+  "disambiguation": false,
+  "score": 5.02,
+  "why": [],
+  "key": "Q2545177",
+  "kind": "place",
+  "rating": 6,
+  "note": "Lake Horowhenua"
+ },
+ {
+  "qid": "Q96397645",
+  "lat": -40.473729,
+  "lon": 175.280452,
+  "label": "Oranjehof",
+  "label_mi": "",
+  "desc": "Dutch culture museum in Foxton, New Zealand",
+  "sitelinks": 2,
+  "title_wd": "Oranjehof",
+  "types": [
+   "museum"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": false,
+  "title": "Oranjehof",
+  "offset_m": 402,
+  "along_m": 113021,
+  "along_s": 5408,
+  "side": "left",
+  "length": 9875,
+  "categories": [
+   "2017 establishments in New Zealand",
+   "Dutch diaspora in New Zealand",
+   "Foxton, New Zealand",
+   "History museums in New Zealand",
+   "Museums in Manawatū-Whanganui"
+  ],
+  "disambiguation": false,
+  "score": 4.75,
+  "why": [
+   "museum+1"
+  ],
+  "key": "Q96397645",
+  "kind": "place",
+  "rating": 7,
+  "note": "Oranjehof Dutch museum / windmill, Foxton"
+ },
+ {
+  "qid": "Q7419028",
+  "lat": -40.391,
+  "lon": 175.3166,
+  "label": "Sanson Tramway",
+  "label_mi": "",
+  "desc": "New Zealand",
+  "sitelinks": 1,
+  "title_wd": "Sanson Tramway",
+  "types": [
+   "industrial tramway"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": false,
+  "title": "Sanson Tramway",
+  "offset_m": 115,
+  "along_m": 122753,
+  "along_s": 5906,
+  "side": "right",
+  "length": 5448,
+  "categories": [
+   "1885 in New Zealand",
+   "1945 in New Zealand",
+   "Closed railway lines in New Zealand",
+   "Rail transport in Manawatū-Whanganui",
+   "Railway lines closed in 1945",
+   "Railway lines in New Zealand",
+   "Railway lines opened in 1885"
+  ],
+  "disambiguation": false,
+  "score": 3.26,
+  "why": [],
+  "key": "Q7419028",
+  "kind": "place",
+  "rating": 7,
+  "note": "Sanson tramway"
+ },
+ {
+  "qid": "Q834869",
+  "lat": -40.175,
+  "lon": 175.383333333,
+  "label": "Bulls",
+  "label_mi": "Ō-hine-puhiawe",
+  "desc": "locality in Rangitikei District, Manawatū-Whanganui Region, New Zealand",
+  "sitelinks": 13,
+  "title_wd": "Bulls, New Zealand",
+  "types": [
+   "locality"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": false,
+  "title": "Bulls, New Zealand",
+  "offset_m": 136,
+  "along_m": 150542,
+  "along_s": 7242,
+  "side": "left",
+  "length": 21163,
+  "categories": [
+   "Populated places in Manawatū-Whanganui",
+   "Populated places on the Rangitīkei River",
+   "Rangitikei District"
+  ],
+  "disambiguation": false,
+  "score": 5.06,
+  "why": [],
+  "key": "Q834869",
+  "kind": "place",
+  "rating": 7,
+  "note": "Bulls"
+ },
+ {
+  "key": "pp:11007881",
+  "kind": "paperspast",
+  "label": "Silverhope",
+  "rating": 9,
+  "note": "1894 headless ghost, lights, swinging gates on a dead settler's land",
+  "along_m": 181100,
+  "along_s": 8800,
+  "side": "right",
+  "offset_m": 0,
+  "lat": -39.968,
+  "lon": 175.53,
+  "paper": {
+   "score": 9,
+   "title": "THE GHOST OF SILVERHOPE. (Wanganui Chronicle, 27 April 1894)",
+   "date": "1894-04-27",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/WC18940427.2.19",
+   "publisher": [
+    "Wanganui Chronicle"
+   ],
+   "usage": [
+    "Share",
+    "Modify",
+    "Use commercially"
+   ],
+   "rights": "No known copyright restrictions",
+   "dnz_id": 11007881,
+   "context": [],
+   "odd": [
+    "ghost",
+    "weird"
+   ],
+   "words": 221,
+   "excerpt": "the ghost of silverhope 4 a story would delight invostigators of psychical phonomomi reaches us from the neighbourhood of silverhopa our authority is unimpeachable and a satisfactory explanation has not so far been forthcoming the central figure or apparition is a body without a himd yet seemingly not without some power of mind by which movements are mystically controlled that no one has yofc been able to come in close contact or approach the ghost noar enoug"
+  }
+ },
+ {
+  "key": "pp:29241884",
+  "kind": "paperspast",
+  "label": "Mangaweka",
+  "rating": 7,
+  "note": "1902 5.5-ton casting falls ~300 ft at Makohine viaduct; workman leaps clear",
+  "along_m": 200236,
+  "along_s": 9706,
+  "side": "left",
+  "offset_m": 152,
+  "lat": -39.869999,
+  "lon": 175.68277,
+  "paper": {
+   "score": 10,
+   "title": "EXTRAORDINARY ACCIDENT AT MANGAWEKA. (Wairarapa Daily Times, 28 January 1902)",
+   "date": "1902-01-28",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/WDT19020128.2.13",
+   "publisher": [
+    "Wairarapa Daily Times"
+   ],
+   "usage": [
+    "Share",
+    "Modify",
+    "Use commercially"
+   ],
+   "rights": "No known copyright restrictions",
+   "dnz_id": 29241884,
+   "context": [],
+   "odd": [
+    "extraordinary",
+    "narrow",
+    "escape"
+   ],
+   "words": 122,
+   "excerpt": "extraordinary accident at mangaweka heavy casting falls over three hundred feet a narrow escape of some of the workmen by teleqrapti special to daily times mangaweka this day an accident which might have been attended with loss of life occurred at the makohine viaduct yesterday one of the struds weighing five and r a-half tons was being hoisted into posi tion when the shackle broke and the mass of iron fell smashing through tho scaffolding and embedding itself in the grou"
+  }
+ },
+ {
+  "qid": "Q1767257",
+  "lat": -39.809,
+  "lon": 175.789,
+  "label": "Mangaweka",
+  "label_mi": "",
+  "desc": "locality in New Zealand",
+  "sitelinks": 4,
+  "title_wd": "Mangaweka",
+  "types": [
+   "locality"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": false,
+  "title": "Mangaweka",
+  "offset_m": 21,
+  "along_m": 213095,
+  "along_s": 10295,
+  "side": "left",
+  "length": 20422,
+  "categories": [
+   "Populated places in Manawatū-Whanganui",
+   "Populated places on the Rangitīkei River",
+   "Rangitikei District"
+  ],
+  "disambiguation": false,
+  "score": 4.38,
+  "why": [],
+  "key": "Q1767257",
+  "kind": "place",
+  "rating": 6,
+  "note": "Mangaweka"
+ },
+ {
+  "key": "pp:26315675",
+  "kind": "paperspast",
+  "label": "Taihape",
+  "rating": 8,
+  "note": "1917 W. Vella shears world-record 339 in a Taihape shed",
+  "along_m": 234004,
+  "along_s": 11294,
+  "side": "right",
+  "offset_m": 0,
+  "lat": -39.676666666,
+  "lon": 175.796666666,
+  "paper": {
+   "score": 10,
+   "title": "SHEARING EXTRAORDINARY (Wanganui Chronicle, 31 December 1917)",
+   "date": "1917-12-31",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/WC19171231.2.40",
+   "publisher": [
+    "Wanganui Chronicle"
+   ],
+   "usage": [
+    "Share",
+    "Modify",
+    "Use commercially"
+   ],
+   "rights": "No known copyright restrictions",
+   "dnz_id": 26315675,
+   "context": [],
+   "odd": [
+    "extraordinary",
+    "remarkable",
+    "lost",
+    "record"
+   ],
+   "words": 241,
+   "excerpt": "shearing extraordinary world record broken at taihape a few days ago it was predicted in these columns that the world best previous tally would he broken by one of the dominion champion shearers in a taihape shed it is with pleasure we are able to record that mr w vella who was out after the record tally at mr j mccarten shed on friday finished up with the world record tally of 339 the previous best tally was 333 put up by riano but lllano tally was made on lambs vella performance is the mor"
+  }
+ },
+ {
+  "key": "pp:27527213",
+  "kind": "paperspast",
+  "label": "Turangarere",
+  "rating": 8,
+  "note": "1904 man found buried to the neck in mud; Maori dig him out and nurse him",
+  "along_m": 247709,
+  "along_s": 11974,
+  "side": "right",
+  "offset_m": 0,
+  "lat": -39.586,
+  "lon": 175.736,
+  "paper": {
+   "score": 8,
+   "title": "A Man Buried in the Mud. (Manawatu Standard, 13 September 1904)",
+   "date": "1904-09-13",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/MS19040913.2.22",
+   "publisher": [
+    "Manawatu Standard"
+   ],
+   "usage": [
+    "Share",
+    "Modify",
+    "Use commercially"
+   ],
+   "rights": "No known copyright restrictions",
+   "dnz_id": 27527213,
+   "context": [
+    "taihape"
+   ],
+   "odd": [
+    "found",
+    "buried"
+   ],
+   "words": 106,
+   "excerpt": "a man buried in the mud ail incident on a taihape road per press association taihape this day a man named scotty mclntyre a carpenter at turangarere was-found buried in the mud up to his neek on sunday morning the maoris cut a channel in to the man andrescued him he was in a very exhausted condition the maoris took him to a pah washed and nursed him it is supposed that mclntyre was returning after midnight from taihape that his horse fell and wandering along the road in the dark that he got bogged and was unable to extricate himself the man has now recovered"
+  }
+ },
+ {
+  "key": "pp:13991770",
+  "kind": "paperspast",
+  "label": "Waiouru",
+  "rating": 8,
+  "note": "1909 Ngauruhoe erupting, seen from the train",
+  "along_m": 264090,
+  "along_s": 12728,
+  "side": "right",
+  "offset_m": 0,
+  "lat": -39.469,
+  "lon": 175.676,
+  "paper": {
+   "score": 9,
+   "title": "A MAGNIFICENT SPECTACLE. (Poverty Bay Herald, 15 March 1909)",
+   "date": "1909-03-15",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/PBH19090315.2.30.2",
+   "publisher": [
+    "Poverty Bay Herald"
+   ],
+   "usage": [
+    "Share",
+    "Modify",
+    "Use commercially"
+   ],
+   "rights": "No known copyright restrictions",
+   "dnz_id": 13991770,
+   "context": [
+    "auckland",
+    "ohakune",
+    "ruapehu",
+    "taihape",
+    "tongariro",
+    "waimarino"
+   ],
+   "odd": [
+    "curious",
+    "remarkable",
+    "thrilling",
+    "weird",
+    "unusual",
+    "lost",
+    "found",
+    "buried"
+   ],
+   "words": 2017,
+   "excerpt": "a magnificent spectacle series of whirlwinds the auckland herald correspondent supplied the following vivid description by telegraph from waiouru on thursday passengers by the wednesday night through train had a superb view ef the mountain when the train was above raurimu siral and ran out on the waimarino plains the sun was well up above ngauruhoe shining pn a dense cloud of dust and srrioke twhich hung around the volcano that an eruption was m progress was evudent frpm the dust otherwise the great cone looked much as usual save that no 6now was m view presently a dark column of s"
+  }
+ },
+ {
+  "qid": "Q207284",
+  "lat": -39.281666666,
+  "lon": 175.568611111,
+  "label": "Mount Ruapehu",
+  "label_mi": "Ruapehu",
+  "desc": "active stratovolcano in central North Island, New Zealand",
+  "sitelinks": 52,
+  "title_wd": "Mount Ruapehu",
+  "types": [
+   "volcano"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": true,
+  "title": "Mount Ruapehu",
+  "offset_m": 14324,
+  "along_m": 288226,
+  "along_s": 13814,
+  "side": "left",
+  "length": 84230,
+  "categories": [
+   "20th-century volcanic events",
+   "Active volcanoes",
+   "Holocene stratovolcanoes",
+   "Mountains of Manawatū-Whanganui",
+   "Pleistocene stratovolcanoes",
+   "Stratovolcanoes of New Zealand",
+   "Taupō Volcanic Zone",
+   "Tongariro National Park",
+   "Tongariro Volcanic Centre",
+   "Ultra-prominent peaks of Oceania",
+   "Volcanic crater lakes",
+   "Volcanoes of Manawatū-Whanganui"
+  ],
+  "disambiguation": false,
+  "score": 10.52,
+  "why": [
+   "earthquake+3"
+  ],
+  "key": "Q207284",
+  "kind": "place",
+  "rating": 9,
+  "note": "Ruapehu"
+ },
+ {
+  "qid": "Q122795",
+  "lat": -39.129722222,
+  "lon": 175.635833333,
+  "label": "Mount Tongariro",
+  "label_mi": "Tongariro",
+  "desc": "Compound volcano on the North Island of New Zealand",
+  "sitelinks": 38,
+  "title_wd": "Mount Tongariro",
+  "types": [
+   "mountain"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": true,
+  "title": "Mount Tongariro",
+  "offset_m": 11562,
+  "along_m": 304317,
+  "along_s": 14635,
+  "side": "left",
+  "length": 24013,
+  "categories": [
+   "Active volcanoes",
+   "Complex volcanoes",
+   "Holocene stratovolcanoes",
+   "Mountains of Waikato",
+   "Pleistocene stratovolcanoes",
+   "Ruapehu District",
+   "Stratovolcanoes of New Zealand",
+   "Taupō Volcanic Zone",
+   "Tongariro National Park",
+   "Tongariro Volcanic Centre",
+   "VEI-5 volcanoes",
+   "Volcanic crater lakes",
+   "Volcanoes of Waikato"
+  ],
+  "disambiguation": false,
+  "score": 9.78,
+  "why": [
+   "earthquake+3"
+  ],
+  "key": "Q122795",
+  "kind": "place",
+  "rating": 6,
+  "note": "Tongariro"
+ },
+ {
+  "qid": "Q7193481",
+  "lat": -39.041333,
+  "lon": 175.768694,
+  "label": "Pihanga",
+  "label_mi": "Pihanga",
+  "desc": "mountain in Tongariro National Park, New Zealand",
+  "sitelinks": 7,
+  "title_wd": "Pihanga",
+  "types": [
+   "mountain"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": true,
+  "title": "Pihanga",
+  "offset_m": 3931,
+  "along_m": 320855,
+  "along_s": 15424,
+  "side": "left",
+  "length": 6174,
+  "categories": [
+   "Protected areas of Waikato",
+   "Ruapehu District",
+   "Taupō Volcanic Zone",
+   "Tongariro National Park",
+   "Tongariro Volcanic Centre",
+   "Volcanoes of Waikato"
+  ],
+  "disambiguation": false,
+  "score": 8.21,
+  "why": [
+   "earthquake+3"
+  ],
+  "key": "Q7193481",
+  "kind": "place",
+  "rating": 8,
+  "note": "Pihanga"
+ },
+ {
+  "qid": "Q199903",
+  "lat": -38.816666666,
+  "lon": 175.916666666,
+  "label": "Lake Taupō",
+  "label_mi": "Taupōmoana",
+  "desc": "New Zealand's largest lake",
+  "sitelinks": 57,
+  "title_wd": "Lake Taup%C5%8D",
+  "types": [
+   "volcanic crater lake"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": true,
+  "title": "Lake Taupō",
+  "offset_m": 8462,
+  "along_m": 343583,
+  "along_s": 16748,
+  "side": "left",
+  "length": 20003,
+  "categories": [
+   "Calderas of New Zealand",
+   "Lake Taupō",
+   "Lakes of Waikato",
+   "Supervolcanoes",
+   "Taupō District",
+   "Taupō Volcanic Zone",
+   "VEI-8 volcanoes",
+   "Volcanic crater lakes",
+   "Waikato River"
+  ],
+  "disambiguation": false,
+  "score": 10.97,
+  "why": [
+   "earthquake+3",
+   "largest+1"
+  ],
+  "key": "Q199903",
+  "kind": "place",
+  "rating": 7,
+  "note": "Lake Taupō"
+ },
+ {
+  "qid": "Q3775494",
+  "lat": -38.854,
+  "lon": 176.012,
+  "label": "Taupō Volcano",
+  "label_mi": "",
+  "desc": "Caldera Volcano in New Zealand",
+  "sitelinks": 20,
+  "title_wd": "Taup%C5%8D Volcano",
+  "types": [
+   "volcano"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": true,
+  "title": "Taupō Volcano",
+  "offset_m": 295,
+  "along_m": 350731,
+  "along_s": 17263,
+  "side": "left",
+  "length": 55799,
+  "categories": [
+   "Calderas of New Zealand",
+   "Geology of New Zealand",
+   "Holocene calderas",
+   "Lake Taupō",
+   "Landforms of Waikato",
+   "Lists of volcanic eruptions",
+   "Pleistocene calderas",
+   "Supervolcanoes",
+   "Taupō Volcanic Zone",
+   "Tsunamis in New Zealand",
+   "VEI-6 volcanoes",
+   "VEI-7 volcanoes",
+   "VEI-8 volcanoes",
+   "Volcanoes of Waikato"
+  ],
+  "disambiguation": false,
+  "score": 9.74,
+  "why": [
+   "earthquake+3"
+  ],
+  "key": "Q3775494",
+  "kind": "place",
+  "rating": 9,
+  "note": "Taupō Volcano / Hatepe eruption"
+ },
+ {
+  "qid": "Q38477",
+  "lat": -38.650917,
+  "lon": 176.089972,
+  "label": "Huka Falls",
+  "label_mi": "",
+  "desc": "waterfall in New Zealand",
+  "sitelinks": 19,
+  "title_wd": "Huka Falls",
+  "types": [
+   "waterfall"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": false,
+  "title": "Huka Falls",
+  "offset_m": 2423,
+  "along_m": 378894,
+  "along_s": 19022,
+  "side": "right",
+  "length": 3336,
+  "categories": [
+   "Taupō District",
+   "Waikato River",
+   "Waterfalls of Waikato"
+  ],
+  "disambiguation": false,
+  "score": 4.09,
+  "why": [],
+  "key": "Q38477",
+  "kind": "place",
+  "rating": 8,
+  "note": "Huka Falls"
+ },
+ {
+  "key": "pp:19856839",
+  "kind": "paperspast",
+  "label": "Oruanui",
+  "rating": 8,
+  "note": "1922 Taupo earthquake swarm, fissures at Oruanui; sand fountains (19857583)",
+  "along_m": 388241,
+  "along_s": 19463,
+  "side": "left",
+  "offset_m": 0,
+  "lat": -38.585348,
+  "lon": 176.019675,
+  "paper": {
+   "score": 8,
+   "title": "TAUPO SHAKES (Evening Post, 28 June 1922)",
+   "date": "1922-06-28",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19220628.2.64",
+   "publisher": [
+    "Evening Post"
+   ],
+   "usage": [
+    "Share",
+    "Modify"
+   ],
+   "rights": "Some rights reserved",
+   "dnz_id": 19856839,
+   "context": [
+    "taupo",
+    "wellington"
+   ],
+   "odd": [
+    "curious",
+    "remarkable",
+    "bet",
+    "record"
+   ],
+   "words": 1077,
+   "excerpt": "orth-westward of taupo and at a depth of roughly three miles there is still not enough evidence to show whether or not there is a prospect of a dangerous upheaval but the situation cannot be said to be in any way alarming the seismographs used gave records of both itorizontal and vertical components and the records from the vertical seismograph gave particularly interesting results professor marsden stated that he considered that the fissures at oruanui and a few other places were relatively unimportant as danger signs as they were in loose alluvial soil which yielded easily to the shaking stresses of an earthquake no serious damage done commenting on the earthquakes generally professor marsden said that their most notable feature is not their great violence or the damage caused but the continuity of the series and the recurrence of series after series a number of slips of earth have occ"
+  }
+ },
+ {
+  "qid": "Q79307828",
+  "lat": -38.379029,
+  "lon": 176.002355,
+  "label": "Te Kohatu o Hatupatu",
+  "label_mi": "",
+  "desc": "wāhi tapu in Atiamuri, New Zealand",
+  "sitelinks": 0,
+  "title_wd": "",
+  "types": [
+   "wāhi tapu"
+  ],
+  "heritage": [
+   "Wāhi Tapu"
+  ],
+  "hnz": "9505",
+  "landmark": false,
+  "title": "",
+  "offset_m": 18,
+  "along_m": 415397,
+  "along_s": 20686,
+  "side": "right",
+  "score": 2.0,
+  "why": [
+   "heritage"
+  ],
+  "key": "Q79307828",
+  "kind": "place",
+  "rating": 7,
+  "note": "Hatupatu's rock"
+ },
+ {
+  "qid": "Q112685",
+  "lat": -38.22,
+  "lon": 175.872,
+  "label": "Tokoroa",
+  "label_mi": "",
+  "desc": "town in the Waikato region of the North Island of New Zealand",
+  "sitelinks": 13,
+  "title_wd": "Tokoroa",
+  "types": [
+   "town"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": false,
+  "title": "Tokoroa",
+  "offset_m": 185,
+  "along_m": 439279,
+  "along_s": 21790,
+  "side": "left",
+  "length": 79389,
+  "categories": [
+   "Populated places in Waikato",
+   "South Waikato District",
+   "Tokoroa"
+  ],
+  "disambiguation": false,
+  "score": 5.62,
+  "why": [],
+  "key": "Q112685",
+  "kind": "place",
+  "rating": 6,
+  "note": "Tokoroa"
+ },
+ {
+  "key": "pp:14817115",
+  "kind": "paperspast",
+  "label": "Putāruru",
+  "rating": 8,
+  "note": "1911 bush-tram locomotive turns three somersaults on 'the corkscrew'",
+  "along_m": 462213,
+  "along_s": 22924,
+  "side": "left",
+  "offset_m": 0,
+  "lat": -38.053,
+  "lon": 175.78,
+  "paper": {
+   "score": 10,
+   "title": "A THRILLING ADVENTURE. (Poverty Bay Herald, 21 February 1911)",
+   "date": "1911-02-21",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/PBH19110221.2.29",
+   "publisher": [
+    "Poverty Bay Herald"
+   ],
+   "usage": [
+    "Share",
+    "Modify",
+    "Use commercially"
+   ],
+   "rights": "No known copyright restrictions",
+   "dnz_id": 14817115,
+   "context": [
+    "taupo"
+   ],
+   "odd": [
+    "thrilling",
+    "adventure"
+   ],
+   "words": 83,
+   "excerpt": "a thrilling adventure i per press association t auokland last night the locomotive drawing the taupo totara timber company train from putaruru to mokai capsized on saturday night on the part of the line known as the corkscrew it turned three complete somersaults avith the driver and fireman m the cab and it is a miracle that they were not killed outright the fireman received a fractured skull and the driver avas severely scalded the fireman avas removed to the haihiltpn hospital to-day"
+  }
+ },
+ {
+  "qid": "Q2436180",
+  "lat": -37.978,
+  "lon": 175.757,
+  "label": "Tīrau",
+  "label_mi": "Tīrau",
+  "desc": "small town in New Zealand",
+  "sitelinks": 11,
+  "title_wd": "T%C4%ABrau",
+  "types": [
+   "town"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": false,
+  "title": "Tīrau",
+  "offset_m": 8,
+  "along_m": 473216,
+  "along_s": 23600,
+  "side": "left",
+  "length": 39100,
+  "categories": [
+   "Populated places in Waikato",
+   "South Waikato District"
+  ],
+  "disambiguation": false,
+  "score": 5.22,
+  "why": [],
+  "key": "Q2436180",
+  "kind": "place",
+  "rating": 8,
+  "note": "Tīrau corrugated-iron buildings"
+ },
+ {
+  "qid": "Q5902511",
+  "lat": -37.9522,
+  "lon": 175.657,
+  "label": "Horahora Power Station",
+  "label_mi": "",
+  "desc": "defunct power station now submerged by Lake Karapiro",
+  "sitelinks": 2,
+  "title_wd": "Horahora Power Station",
+  "types": [
+   "hydroelectric power station"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": false,
+  "title": "Horahora Power Station",
+  "offset_m": 593,
+  "along_m": 485710,
+  "along_s": 24207,
+  "side": "left",
+  "length": 6667,
+  "categories": [
+   "1910s architecture in New Zealand",
+   "1913 establishments in New Zealand",
+   "1947 disestablishments in New Zealand",
+   "Buildings and structures in Waikato",
+   "Energy infrastructure completed in 1913",
+   "Hydroelectric power stations in New Zealand",
+   "Waikato River"
+  ],
+  "disambiguation": false,
+  "score": 3.6,
+  "why": [],
+  "key": "Q5902511",
+  "kind": "place",
+  "rating": 7,
+  "note": "Horahora power station under Lake Karapiro"
+ },
+ {
+  "qid": "Q1028261",
+  "lat": -37.883333333,
+  "lon": 175.466666666,
+  "label": "Cambridge",
+  "label_mi": "Kemureti",
+  "desc": "town in the Waikato Region of the North Island of New Zealand",
+  "sitelinks": 24,
+  "title_wd": "Cambridge, New Zealand",
+  "types": [
+   "town"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": false,
+  "title": "Cambridge, New Zealand",
+  "offset_m": 17,
+  "along_m": 506038,
+  "along_s": 25225,
+  "side": "left",
+  "length": 53111,
+  "categories": [
+   "Cambridge, New Zealand",
+   "Populated places in Waikato",
+   "Populated places on the Waikato River",
+   "Waipā District"
+  ],
+  "disambiguation": false,
+  "score": 7.83,
+  "why": [
+   "shipwreck+2"
+  ],
+  "key": "Q1028261",
+  "kind": "place",
+  "rating": 6,
+  "note": "Cambridge"
+ },
+ {
+  "key": "pp:28104178",
+  "kind": "paperspast",
+  "label": "Tamahere",
+  "rating": 8,
+  "note": "1887 'saurian monster' eats a dead horse near Cambridge",
+  "along_m": 518821,
+  "along_s": 25812,
+  "side": "left",
+  "offset_m": 0,
+  "lat": -37.828,
+  "lon": 175.356,
+  "paper": {
+   "score": 12,
+   "title": "THAT SAURIAN MONSTER. (Auckland Star, 06 May 1887)",
+   "date": "1887-05-06",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/AS18870506.2.26",
+   "publisher": [
+    "Auckland Star"
+   ],
+   "usage": [
+    "Share",
+    "Modify",
+    "Use commercially"
+   ],
+   "rights": "No known copyright restrictions",
+   "dnz_id": 28104178,
+   "context": [
+    "auckland",
+    "cambridge",
+    "hamilton",
+    "waikato"
+   ],
+   "odd": [
+    "mysterious",
+    "lost",
+    "found",
+    "monster"
+   ],
+   "words": 414,
+   "excerpt": "ining the piiinthe neighbourhood of the hbitse footprints of a large animal were found we trackecf across the paddock jw the ground was soft but were lost 1 fte next one as the ground in that hvd the footprints ure described jjtdg a very large pad with three in front of it like the hamilton jtar it was also seen by children russell little ones were but en sg to catch eels and they saw it s home followed by their dog j mr jsjent to his brother at tamahere and jjnabout itand wantedhim to join in rafter the monster but that gentleman pot on m r a w pearson and mr phaifly however accompanied mr jwelto his form armed to the teeth gatended lying in wait for it last night 2 monster show itselfit will have ij1 time of it as one of the gentlemen jtported to liave done big shooting on tlie vni continent with a revolver and ttei-kria that one of these arms has gluded-i n the outfit an auckland e 11"
+  }
+ },
+ {
+  "key": "pp:4024589",
+  "kind": "paperspast",
+  "label": "Hamilton",
+  "rating": 8,
+  "note": "1877 Hamilton East elopement; plotted letters with sleeping powders (27882763)",
+  "along_m": 528269,
+  "along_s": 26500,
+  "side": "left",
+  "offset_m": 0,
+  "lat": -37.783333333,
+  "lon": 175.283333333,
+  "paper": {
+   "score": 15,
+   "title": "THE HAMILTON EAST ELOPEMENT. (Waikato Times, 18 August 1877)",
+   "date": "1877-08-18",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/WT18770818.2.12",
+   "publisher": [
+    "Waikato Times"
+   ],
+   "usage": [
+    "Share",
+    "Modify",
+    "Use commercially"
+   ],
+   "rights": "No known copyright restrictions",
+   "dnz_id": 4024589,
+   "context": [
+    "auckland",
+    "taupiri"
+   ],
+   "odd": [
+    "escape",
+    "eloped",
+    "elopement",
+    "found"
+   ],
+   "words": 624,
+   "excerpt": "the hamilton east elopement since the auckland star has published certain information concerning the above affair we need have no further delicacy m referring to the matter arid the more especially aa on thursday last the father of tbe young lady caused a warrant to be issued for young lochinyar on the charge l of stealing tbe boat belonging to the hamilton highway board the facts of the case are simply theie for some time past a very respectable tra"
+  }
+ },
+ {
+  "qid": "Q29025530",
+  "lat": -37.56078,
+  "lon": 175.156574,
+  "label": "Huntly rail bridge bombing",
+  "label_mi": "",
+  "desc": "1951 bombing in New Zealand",
+  "sitelinks": 2,
+  "title_wd": "Huntly rail bridge bombing",
+  "types": [
+   "sabotage"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": false,
+  "title": "Huntly rail bridge bombing",
+  "offset_m": 2882,
+  "along_m": 557149,
+  "along_s": 28070,
+  "side": "left",
+  "length": 24094,
+  "categories": [
+   "1951 crimes in New Zealand",
+   "1951 disasters in New Zealand",
+   "1951 explosions",
+   "1951 in rail transport",
+   "1951 labor disputes and strikes",
+   "April 1951 in Oceania",
+   "Attacks on buildings and structures in 1951",
+   "Attacks on buildings and structures in New Zealand",
+   "Bridge bombings",
+   "Bridge disasters caused by terrorism",
+   "Huntly, New Zealand",
+   "Improvised explosive device bombings in Oceania",
+   "Improvised explosive device bombings in the 1950s",
+   "Rail sabotage",
+   "Terrorist incidents by unknown perpetrators",
+   "Terrorist incidents in New Zealand",
+   "Terrorist incidents in Oceania in 1951",
+   "Terrorist incidents on railway systems",
+   "Unsolved crimes in New Zealand"
+  ],
+  "disambiguation": false,
+  "score": 12.62,
+  "why": [
+   "disaster+4",
+   "murder+3",
+   "shipwreck+2"
+  ],
+  "key": "Q29025530",
+  "kind": "place",
+  "rating": 8,
+  "note": "1951 Huntly rail bridge bombing"
+ },
+ {
+  "qid": "Q126109966",
+  "lat": -37.428,
+  "lon": 175.129,
+  "label": "Rangiriri Pa Historic Reserve",
+  "label_mi": "",
+  "desc": "historic reserve in New Zealand",
+  "sitelinks": 0,
+  "title_wd": "",
+  "types": [
+   "historic reserve"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": false,
+  "title": "",
+  "offset_m": 153,
+  "along_m": 574201,
+  "along_s": 28768,
+  "side": "right",
+  "score": 3.0,
+  "why": [
+   "attle+3"
+  ],
+  "key": "Q126109966",
+  "kind": "place",
+  "rating": 8,
+  "note": "Rangiriri pā / Battle of Rangiriri"
+ },
+ {
+  "qid": "Q126109789",
+  "lat": -37.318,
+  "lon": 175.07,
+  "label": "Meremere Pā Historic Reserve",
+  "label_mi": "",
+  "desc": "historic reserve in New Zealand",
+  "sitelinks": 0,
+  "title_wd": "",
+  "types": [
+   "historic reserve",
+   "pā"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": false,
+  "title": "",
+  "offset_m": 316,
+  "along_m": 588614,
+  "along_s": 29376,
+  "side": "right",
+  "score": 3.0,
+  "why": [
+   "attle+3"
+  ],
+  "key": "Q126109789",
+  "kind": "place",
+  "rating": 6,
+  "note": "Meremere pā"
+ },
+ {
+  "key": "pp:17317191",
+  "kind": "paperspast",
+  "label": "Pōkeno",
+  "rating": 9,
+  "note": "1879 funeral halted: is Mr Austen really dead? (2959385, 3633557)",
+  "along_m": 598579,
+  "along_s": 29825,
+  "side": "left",
+  "offset_m": 0,
+  "lat": -37.243,
+  "lon": 175.018,
+  "paper": {
+   "score": 10,
+   "title": "EXTRAORDINARY OCCURRENCE. A FUNERAL INTERRUPTED. SUPPOSED TRANCE. [PER PRESS AGENCY.] Mercer, This Day. (Evening Post, 11 July 1879)",
+   "date": "1879-07-11",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/EP18790711.2.17",
+   "publisher": [
+    "Evening Post"
+   ],
+   "usage": [
+    "Share",
+    "Modify",
+    "Use commercially"
+   ],
+   "rights": "No known copyright restrictions",
+   "dnz_id": 17317191,
+   "context": [
+    "auckland",
+    "mercer"
+   ],
+   "odd": [
+    "extraordinary",
+    "found"
+   ],
+   "words": 187,
+   "excerpt": "extraordinary occurrence a funeral interrupted supposed trance per press agency mercer this day there is extraordinary excitement at pokeno mr austen of pokeno who died as was supposed on monday nd on whom an inquest was held before the coroner captain jackson a verdict of death from heart disease being returned is reported to be still alive the burial was fixed to take place yesterday at pokeno a large number of friends gathered at the house when the funeral party were agitated by the statement that austen could not be dead on the body being examined it was found that the joi"
+  }
+ },
+ {
+  "qid": "Q1723186",
+  "lat": -36.9,
+  "lon": 174.783055555,
+  "label": "Maungakiekie / One Tree Hill",
+  "label_mi": "Maungakiekie",
+  "desc": "mountain in New Zealand",
+  "sitelinks": 17,
+  "title_wd": "Maungakiekie / One Tree Hill",
+  "types": [
+   "mountain"
+  ],
+  "heritage": [],
+  "hnz": "",
+  "landmark": false,
+  "title": "Maungakiekie / One Tree Hill",
+  "offset_m": 1686,
+  "along_m": 644926,
+  "along_s": 31911,
+  "side": "left",
+  "length": 34868,
+  "categories": [
+   "Albert-Eden Local Board Area",
+   "Auckland volcanic field",
+   "Cinder cones",
+   "Heritage New Zealand Category 1 historic places in the Auckland Region",
+   "Hills of the Auckland Region",
+   "Lookouts in Auckland",
+   "Māori culture in Auckland",
+   "Ngāti Whātua",
+   "Parks in Auckland",
+   "Pā sites",
+   "Te Waiohua",
+   "Tourist attractions in Auckland",
+   "Volcanoes of the Auckland Region"
+  ],
+  "disambiguation": false,
+  "score": 12.94,
+  "why": [
+   "earthquake+3",
+   "attle+3",
+   "category 1+2"
+  ],
+  "key": "Q1723186",
+  "kind": "place",
+  "rating": 9,
+  "note": "Maungakiekie / One Tree Hill"
+ }
+]
