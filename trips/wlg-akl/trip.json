@@ -1,0 +1,8 @@
+{
+  "name": "Wellington to Auckland via SH1",
+  "date": "2026-12-19",
+  "waypoints": ["Wellington", "Levin, New Zealand", "Bulls, New Zealand", "Taihape", "Waiouru", "Taupō",
+                "Tokoroa", "Putāruru", "Tīrau", "Cambridge, New Zealand", "Hamilton, New Zealand", "Auckland"],
+  "corridor_m": 3000,
+  "spacing_min": 12
+}
