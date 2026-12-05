@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #111; color: #f4f1ea;
+  font: 20px/1.35 -apple-system, system-ui, sans-serif; -webkit-user-select: none; user-select: none; }
+#app { min-height: 100%; padding: env(safe-area-inset-top) 16px env(safe-area-inset-bottom); display: flex; flex-direction: column; }
+header { display: flex; gap: 8px; padding: 10px 0; align-items: center; }
+.pill { background: #2a2a2a; color: #bbb; border: 0; border-radius: 999px; padding: 6px 12px; font-size: 15px; }
+#btn-menu { margin-left: auto; font-size: 20px; }
+.pill.ok { background: #1f3d2a; color: #9be3b0; } .pill.warn { background: #4a3a12; color: #ffd27a; }
+.screen { flex: 1; display: flex; flex-direction: column; gap: 18px; justify-content: center; }
+.hidden { display: none !important; }
+h1 { font-size: 40px; margin: 0; } h2 { margin: 0; }
+.sub, .hint { color: #aaa; margin: 0; } .hint { font-size: 16px; }
+button.big { font-size: 34px; font-weight: 700; padding: 34px 20px; border-radius: 22px; border: 0; background: #333; color: #fff; width: 100%; }
+button.big.primary { background: #e8a33d; color: #111; }
+button.big:disabled { opacity: .25; }
+button.mid { flex: 1; font-size: 22px; padding: 22px 10px; border-radius: 16px; border: 0; background: #2c2c2c; color: #ddd; }
+button.small { font-size: 17px; padding: 12px; border-radius: 12px; border: 0; background: #2c2c2c; color: #ddd; }
+.row { display: flex; gap: 12px; }
+#now { text-align: center; } .label { color: #e8a33d; font-size: 18px; text-transform: uppercase; letter-spacing: .08em; }
+.name { font-size: 38px; font-weight: 800; margin: 6px 0; } .dist { font-size: 24px; color: #ccc; }
+#now.playing .name { color: #ffd27a; }
+#sim-controls { display: flex; flex-direction: column; gap: 8px; font-size: 16px; color: #aaa; background: #1b1b1b; padding: 12px; border-radius: 12px; }
+#sim-controls input[type=range] { width: 60%; vertical-align: middle; }
+#screen-menu { justify-content: flex-start; overflow-y: auto; -webkit-user-select: text; user-select: text; }
+#stop-list { padding-left: 22px; font-size: 16px; } #stop-list li { margin-bottom: 14px; }
+#stop-list .played { color: #777; } #stop-list a { color: #e8a33d; }
+.story { color: #ccc; margin: 4px 0; } .flag { color: #ffd27a; } .credits { font-size: 13px; color: #888; }

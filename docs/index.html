@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#111">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Road Storyteller</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header>
+    <span id="status-gps" class="pill">GPS: off</span>
+    <span id="status-offline" class="pill">Offline: …</span>
+    <button id="btn-menu" class="pill" aria-label="Menu">☰</button>
+  </header>
+
+  <section id="screen-start" class="screen">
+    <h1>Road Storyteller</h1>
+    <p id="trip-name" class="sub"></p>
+    <button id="btn-drive" class="big primary">Start drive</button>
+    <button id="btn-sim" class="big">Simulate drive</button>
+    <p class="hint">Phone mounted, screen on, Safari in front. Stories play as you approach each place.</p>
+  </section>
+
+  <section id="screen-drive" class="screen hidden">
+    <div id="now">
+      <div id="now-label" class="label">Next story</div>
+      <div id="now-name" class="name">—</div>
+      <div id="now-dist" class="dist"></div>
+    </div>
+    <button id="btn-more" class="big primary" disabled>More</button>
+    <div class="row">
+      <button id="btn-stop" class="mid">Stop audio</button>
+      <button id="btn-replay" class="mid">Replay</button>
+    </div>
+    <div id="sim-controls" class="hidden">
+      <label>Speed <select id="sim-speed">
+        <option value="1">1×</option><option value="10">10×</option>
+        <option value="30" selected>30×</option><option value="120">120×</option></select></label>
+      <label>Start at <input id="sim-km" type="range" min="0" max="650" value="0"> <span id="sim-km-val">0 km</span></label>
+      <button id="btn-sim-pause" class="small">Pause</button>
+    </div>
+    <div id="progress" class="sub"></div>
+  </section>
+
+  <section id="screen-menu" class="screen hidden">
+    <h2>Stories on this trip</h2>
+    <p class="hint">Read sources when parked. ⚑ = please check. ✦ = Māori place story (source shown).</p>
+    <button id="btn-reset" class="small">Forget what's been played</button>
+    <button id="btn-close-menu" class="small">Back</button>
+    <ol id="stop-list"></ol>
+    <p class="credits">Text adapted from Wikipedia (CC BY-SA 4.0) and Papers Past / DigitalNZ (National Library of New Zealand); see each story's sources. Narration generated with Kokoro TTS.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -9,6 +9,9 @@ _session.headers["User-Agent"] = UA
 _last = {}
 
 
+SLOW_HOSTS = {"en.wikipedia.org": 4.0, "www.wikidata.org": 4.0}
+
+
 def get_json(url, params=None, headers=None, min_interval=1.0, cache=True):
     """GET JSON with an on-disk cache (re-runs cost nothing) and per-host pacing."""
     key = hashlib.sha1(json.dumps([url, params], sort_keys=True).encode()).hexdigest()
@@ -17,7 +20,8 @@ def get_json(url, params=None, headers=None, min_interval=1.0, cache=True):
         with open(path) as f:
             return json.load(f)
     host = url.split("/")[2]
-    for attempt in range(6):
+    min_interval = max(min_interval, SLOW_HOSTS.get(host, 0))
+    for attempt in range(8):
         wait = _last.get(host, 0) + min_interval - time.time()
         if wait > 0:
             time.sleep(wait)
@@ -30,7 +34,7 @@ def get_json(url, params=None, headers=None, min_interval=1.0, cache=True):
             continue
         if r.status_code in (429, 500, 502, 503, 504):
             retry = r.headers.get("Retry-After", "")
-            time.sleep(int(retry) if retry.isdigit() else 10 * 2 ** attempt)
+            time.sleep(int(retry) if retry.isdigit() else min(600, 30 * 2 ** attempt))
             continue
         r.raise_for_status()
         data = r.json()
